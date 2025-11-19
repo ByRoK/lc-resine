@@ -1,0 +1,123 @@
+import { jsxRenderer } from 'hono/jsx-renderer'
+
+export const renderer = jsxRenderer(({ children, title, showHeader = true, showFooter = true, type }) => {
+  return (
+    <html lang="fr">
+      <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>{title || 'L&C Résine - Revêtements de sols professionnels'}</title>
+        <meta name="description" content="L&C Résine - Experts en revêtements de sols en résine pour professionnels et particuliers" />
+        
+        {/* Favicon */}
+        <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>🌊</text></svg>" />
+        
+        {/* Styles */}
+        <link href="/static/style.css" rel="stylesheet" />
+        
+        {/* Font Awesome pour les icônes */}
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+      </head>
+      <body>
+        {showHeader && (
+          <header>
+            <div class="header-container">
+              <a href="/" class="logo">L&C Résine</a>
+              
+              <button class="menu-toggle" aria-label="Menu">
+                <i class="fas fa-bars"></i>
+              </button>
+              
+              {type === 'pro' ? (
+                <nav>
+                  <ul class="nav-menu">
+                    <li><a href="/professionnels">Accueil</a></li>
+                    <li><a href="/professionnels/prestations">Prestations</a></li>
+                    <li><a href="/professionnels/realisations">Réalisations</a></li>
+                    <li><a href="/professionnels/process">Process & Normes</a></li>
+                    <li><a href="/professionnels/contact">Contact</a></li>
+                  </ul>
+                </nav>
+              ) : type === 'particulier' ? (
+                <nav>
+                  <ul class="nav-menu">
+                    <li><a href="/particuliers">Accueil</a></li>
+                    <li><a href="/particuliers/revetements">Revêtements</a></li>
+                    <li><a href="/particuliers/moquette-pierre">Moquette de pierre</a></li>
+                    <li><a href="/particuliers/realisations">Réalisations</a></li>
+                    <li><a href="/particuliers/entretien">Entretien</a></li>
+                    <li><a href="/particuliers/contact">Contact</a></li>
+                  </ul>
+                </nav>
+              ) : (
+                <nav>
+                  <ul class="nav-menu">
+                    <li><a href="/">Accueil</a></li>
+                    <li><a href="/professionnels">Professionnels</a></li>
+                    <li><a href="/particuliers">Particuliers</a></li>
+                  </ul>
+                </nav>
+              )}
+            </div>
+          </header>
+        )}
+        
+        <main>
+          {children}
+        </main>
+        
+        {showFooter && (
+          <footer>
+            <div class="footer-container">
+              <div class="footer-grid">
+                <div class="footer-section">
+                  <h4>L&C Résine</h4>
+                  <p>Experts en revêtements de sols en résine depuis XX ans.</p>
+                  <div class="social-links">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                  </div>
+                </div>
+                
+                <div class="footer-section">
+                  <h4>Professionnels</h4>
+                  <a href="/professionnels">Accueil Pro</a>
+                  <a href="/professionnels/prestations">Prestations</a>
+                  <a href="/professionnels/realisations">Réalisations</a>
+                  <a href="/professionnels/contact">Contact Pro</a>
+                </div>
+                
+                <div class="footer-section">
+                  <h4>Particuliers</h4>
+                  <a href="/particuliers">Accueil Particulier</a>
+                  <a href="/particuliers/revetements">Revêtements</a>
+                  <a href="/particuliers/moquette-pierre">Moquette de pierre</a>
+                  <a href="/particuliers/contact">Contact</a>
+                </div>
+                
+                <div class="footer-section">
+                  <h4>Contact</h4>
+                  <p><i class="fas fa-phone"></i> 04 XX XX XX XX</p>
+                  <p><i class="fas fa-envelope"></i> contact@lc-resine.fr</p>
+                  <p><i class="fas fa-map-marker-alt"></i> Rhône-Alpes</p>
+                </div>
+              </div>
+              
+              <div class="footer-bottom">
+                <p>&copy; {new Date().getFullYear()} L&C Résine - Tous droits réservés</p>
+                <p>
+                  <a href="/mentions-legales" style="margin: 0 1rem;">Mentions légales</a>
+                  <a href="/cgv">CGV</a>
+                </p>
+              </div>
+            </div>
+          </footer>
+        )}
+        
+        {/* Scripts */}
+        <script src="/static/app.js"></script>
+      </body>
+    </html>
+  )
+})
