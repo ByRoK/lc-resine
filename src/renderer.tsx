@@ -75,10 +75,9 @@ export const renderer = jsxRenderer(({ children, title, showHeader = true, showF
                 <div class="footer-section">
                   <img src="/static/images/logo-lc-resine.png" alt="L&C Résine" style="height: 80px; margin-bottom: 1rem;" />
                   <p>Experts en revêtements de sols en résine.</p>
+                  <p style="margin-top: 0.5rem; font-size: 0.9rem;">Intervention dans toute la France</p>
                   <div class="social-links">
-                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
-                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://www.linkedin.com/company/109246170" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
                   </div>
                 </div>
                 
@@ -100,9 +99,9 @@ export const renderer = jsxRenderer(({ children, title, showHeader = true, showF
                 
                 <div class="footer-section">
                   <h4>Contact</h4>
-                  <p><i class="fas fa-phone"></i> 04 XX XX XX XX</p>
-                  <p><i class="fas fa-envelope"></i> contact@lc-resine.fr</p>
-                  <p><i class="fas fa-map-marker-alt"></i> Rhône-Alpes</p>
+                  <p><i class="fas fa-phone"></i> 06 69 98 01 69</p>
+                  <p><i class="fas fa-envelope"></i> secretariat@lc-resine.fr</p>
+                  <p><i class="fas fa-map-marker-alt"></i> 9 Rue des Payssots, 82700 Finhan</p>
                 </div>
               </div>
               

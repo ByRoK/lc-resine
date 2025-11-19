@@ -56,6 +56,7 @@ app.get('/professionnels', (c) => {
         <div class="hero-content">
           <h1>Des sols en résine haute performance pour environnements exigeants</h1>
           <p>Solutions industrielles pour l'aéronautique, l'agroalimentaire, le pharmaceutique et l'industrie lourde</p>
+          <p style="margin-top: 1rem; font-weight: 600; color: var(--color-green);">📍 Intervention dans toute la France</p>
           
           <div class="card-grid" style="margin-top: 3rem;">
             <div class="card">
@@ -466,6 +467,7 @@ app.get('/particuliers', (c) => {
         <div class="hero-content">
           <h1>Des sols décoratifs résistants et élégants pour votre maison</h1>
           <p>Terrasses, garages, intérieurs, escaliers... Transformez vos espaces</p>
+          <p style="margin-top: 1rem; font-weight: 600; color: var(--color-green);">📍 Intervention dans toute la France</p>
           
           <div class="card-grid" style="margin-top: 3rem;">
             <div class="card">
@@ -943,19 +945,20 @@ app.get('/particuliers/contact', (c) => {
             <div class="card text-center">
               <div class="card-icon">📞</div>
               <h4>Téléphone</h4>
-              <p>04 XX XX XX XX</p>
+              <p><a href="tel:0669980169" style="color: var(--color-blue); font-weight: 600;">06 69 98 01 69</a></p>
             </div>
             
             <div class="card text-center">
               <div class="card-icon">📧</div>
               <h4>Email</h4>
-              <p>contact@lc-resine.fr</p>
+              <p><a href="mailto:secretariat@lc-resine.fr" style="color: var(--color-blue); font-weight: 600;">secretariat@lc-resine.fr</a></p>
             </div>
             
             <div class="card text-center">
               <div class="card-icon">📍</div>
-              <h4>Zone d'intervention</h4>
-              <p>Rhône-Alpes et régions limitrophes</p>
+              <h4>Siège Social</h4>
+              <p>9 Rue des Payssots<br/>82700 Finhan</p>
+              <p style="margin-top: 0.5rem; font-weight: 600; color: var(--color-green);">📍 Intervention dans toute la France</p>
             </div>
           </div>
         </div>
@@ -982,12 +985,14 @@ app.get('/mentions-legales', (c) => {
         <div class="container">
           <div class="card">
             <h2>Informations légales</h2>
-            <p><strong>Raison sociale :</strong> L&C Résine</p>
-            <p><strong>Forme juridique :</strong> [À compléter]</p>
-            <p><strong>Capital social :</strong> [À compléter]</p>
-            <p><strong>Siège social :</strong> [À compléter]</p>
-            <p><strong>SIRET :</strong> [À compléter]</p>
-            <p><strong>Email :</strong> contact@lc-resine.fr</p>
+            <p><strong>Raison sociale :</strong> L&C RÉSINE</p>
+            <p><strong>Forme juridique :</strong> SAS (Société par Actions Simplifiée) au capital de 1 000€</p>
+            <p><strong>Capital social :</strong> 1 000€</p>
+            <p><strong>Siège social :</strong> 9 Rue des Payssots, 82700 Finhan, France</p>
+            <p><strong>SIRET :</strong> 988 347 118</p>
+            <p><strong>Immatriculation :</strong> Inscrite au greffe de Montauban le 23/06/2025</p>
+            <p><strong>Téléphone :</strong> <a href="tel:0669980169">06 69 98 01 69</a></p>
+            <p><strong>Email :</strong> <a href="mailto:secretariat@lc-resine.fr">secretariat@lc-resine.fr</a></p>
             
             <h3 style="margin-top: 2rem;">Hébergement</h3>
             <p>Le site est hébergé par Cloudflare Pages.</p>
