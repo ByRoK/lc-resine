@@ -240,50 +240,82 @@ app.get('/professionnels/realisations', (c) => {
         <div class="container">
           <div class="gallery-grid">
             <div class="gallery-item">
-              <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=600" alt="Réalisation 1" />
+              <img src="/static/images/realisations/realisation-pro-01.jpg" alt="Sol industriel résine brillant" />
               <div class="gallery-overlay">
-                <h4>Rénovation bassin Aludium</h4>
-                <p>Revêtement époxy résistant aux produits chimiques</p>
+                <h4>Sol industriel haute brillance</h4>
+                <p>Revêtement époxy pour environnement technique exigeant</p>
               </div>
             </div>
             
             <div class="gallery-item">
-              <img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=600" alt="Réalisation 2" />
-              <div class="gallery-overlay">
-                <h4>Atelier aéronautique</h4>
-                <p>Sol antidérapant haute résistance</p>
-              </div>
-            </div>
-            
-            <div class="gallery-item">
-              <img src="https://images.unsplash.com/photo-1581092162384-8987c1d64926?w=600" alt="Réalisation 3" />
+              <img src="/static/images/realisations/realisation-pro-02.jpg" alt="Grande surface industrielle" />
               <div class="gallery-overlay">
                 <h4>Entrepôt logistique</h4>
-                <p>Marquage au sol et résine polyuréthane</p>
+                <p>Revêtement résine pour trafic intense et charges lourdes</p>
               </div>
             </div>
             
             <div class="gallery-item">
-              <img src="https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?w=600" alt="Réalisation 4" />
+              <img src="/static/images/realisations/realisation-pro-03.jpg" alt="Application résine en cours" />
               <div class="gallery-overlay">
-                <h4>Usine agroalimentaire</h4>
-                <p>Revêtement HACCP hygiénique</p>
+                <h4>Application résine époxy</h4>
+                <p>Travaux en cours - Technique professionnelle</p>
               </div>
             </div>
             
             <div class="gallery-item">
-              <img src="https://images.unsplash.com/photo-1581092583537-20d51876f3c3?w=600" alt="Réalisation 5" />
+              <img src="/static/images/realisations/realisation-pro-04.jpg" alt="Finition sol résine" />
               <div class="gallery-overlay">
-                <h4>Laboratoire pharmaceutique</h4>
-                <p>Sol ESD conducteur salle blanche</p>
+                <h4>Finition professionnelle</h4>
+                <p>Application méticuleuse pour résultat optimal</p>
               </div>
             </div>
             
             <div class="gallery-item">
-              <img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=600" alt="Réalisation 6" />
+              <img src="/static/images/realisations/realisation-pro-05.jpg" alt="Application résine rouleau" />
               <div class="gallery-overlay">
-                <h4>Parking industriel</h4>
-                <p>Résine époxy et marquage sécuritaire</p>
+                <h4>Technique d'application</h4>
+                <p>Application professionnelle au rouleau</p>
+              </div>
+            </div>
+            
+            <div class="gallery-item">
+              <img src="/static/images/realisations/realisation-pro-06.jpg" alt="Parking souterrain avec marquage" />
+              <div class="gallery-overlay">
+                <h4>Parking souterrain</h4>
+                <p>Résine époxy avec marquage au sol sécuritaire</p>
+              </div>
+            </div>
+            
+            <div class="gallery-item">
+              <img src="/static/images/realisations/realisation-pro-07.jpg" alt="Atelier industriel" />
+              <div class="gallery-overlay">
+                <h4>Atelier industriel</h4>
+                <p>Sol résine résistant aux huiles et produits chimiques</p>
+              </div>
+            </div>
+            
+            <div class="gallery-item">
+              <img src="/static/images/realisations/realisation-pro-08.jpg" alt="Hangar aéronautique" />
+              <div class="gallery-overlay">
+                <h4>Hangar aéronautique</h4>
+                <p>Sol technique ultra-résistant pour environnement exigeant</p>
+              </div>
+            </div>
+            
+            <div class="gallery-item">
+              <img src="/static/images/realisations/realisation-pro-09.jpg" alt="Entrepôt grande surface" />
+              <div class="gallery-overlay">
+                <h4>Entrepôt grande surface</h4>
+                <p>Revêtement résine pour stockage et logistique</p>
+              </div>
+            </div>
+            
+            <div class="gallery-item">
+              <img src="/static/images/realisations/realisation-pro-10.jpg" alt="Salle blanche industrielle" />
+              <div class="gallery-overlay">
+                <h4>Salle blanche / Laboratoire</h4>
+                <p>Sol résine lisse et hygiénique conforme normes HACCP</p>
               </div>
             </div>
           </div>
@@ -715,50 +747,50 @@ app.get('/particuliers/realisations', (c) => {
         <div class="container">
           <div class="gallery-grid">
             <div class="gallery-item">
-              <img src="https://images.unsplash.com/photo-1560185127-6d55a8b8b2c0?w=600" alt="Réalisation 1" />
+              <img src="/static/images/realisations/realisation-pro-03.jpg" alt="Garage résine grise" />
               <div class="gallery-overlay">
-                <h4>Terrasse moderne</h4>
-                <p>Résine décorative effet béton ciré</p>
+                <h4>Garage résidentiel</h4>
+                <p>Résine époxy grise effet béton ciré</p>
               </div>
             </div>
             
             <div class="gallery-item">
-              <img src="https://images.unsplash.com/photo-1560185009-5bf9f2849488?w=600" alt="Réalisation 2" />
+              <img src="/static/images/realisations/realisation-pro-06.jpg" alt="Parking privé" />
               <div class="gallery-overlay">
-                <h4>Plage de piscine</h4>
-                <p>Moquette de pierre drainante</p>
+                <h4>Parking privé avec marquage</h4>
+                <p>Sol résine avec délimitation personnalisée</p>
               </div>
             </div>
             
             <div class="gallery-item">
-              <img src="https://images.unsplash.com/photo-1560184897-ae75f418493e?w=600" alt="Réalisation 3" />
+              <img src="/static/images/realisations/realisation-pro-02.jpg" alt="Grande surface résine" />
               <div class="gallery-overlay">
-                <h4>Garage privé</h4>
-                <p>Résine époxy grise lissée</p>
+                <h4>Grand garage / Atelier</h4>
+                <p>Revêtement résine résistant et facile d'entretien</p>
               </div>
             </div>
             
             <div class="gallery-item">
-              <img src="https://images.unsplash.com/photo-1560185007-cde436f6a4d0?w=600" alt="Réalisation 4" />
+              <img src="/static/images/realisations/realisation-pro-10.jpg" alt="Sol résine bleu" />
               <div class="gallery-overlay">
-                <h4>Salon intérieur</h4>
-                <p>Effet quartz minéral</p>
+                <h4>Espace moderne</h4>
+                <p>Résine colorée pour un effet contemporain</p>
               </div>
             </div>
             
             <div class="gallery-item">
-              <img src="https://images.unsplash.com/photo-1560185127-6d55a8b8b2c0?w=600" alt="Réalisation 5" />
+              <img src="/static/images/realisations/realisation-pro-01.jpg" alt="Sol brillant" />
               <div class="gallery-overlay">
-                <h4>Escalier rénové</h4>
-                <p>Résine antidérapante</p>
+                <h4>Sol haute brillance</h4>
+                <p>Finition miroir pour un effet luxueux</p>
               </div>
             </div>
             
             <div class="gallery-item">
-              <img src="https://images.unsplash.com/photo-1560184897-ae75f418493e?w=600" alt="Réalisation 6" />
+              <img src="/static/images/realisations/realisation-pro-08.jpg" alt="Hangar privé" />
               <div class="gallery-overlay">
-                <h4>Allée de jardin</h4>
-                <p>Moquette de pierre beige</p>
+                <h4>Hangar / Local technique</h4>
+                <p>Sol résine blanc ultra-résistant</p>
               </div>
             </div>
           </div>
