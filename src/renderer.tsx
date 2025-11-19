@@ -10,7 +10,7 @@ export const renderer = jsxRenderer(({ children, title, showHeader = true, showF
         <meta name="description" content="L&C Résine - Experts en revêtements de sols en résine pour professionnels et particuliers" />
         
         {/* Favicon */}
-        <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>🌊</text></svg>" />
+        <link rel="icon" type="image/png" href="/static/images/logo-lc-resine.png" />
         
         {/* Styles */}
         <link href="/static/style.css" rel="stylesheet" />
@@ -22,7 +22,9 @@ export const renderer = jsxRenderer(({ children, title, showHeader = true, showF
         {showHeader && (
           <header>
             <div class="header-container">
-              <a href="/" class="logo">L&C Résine</a>
+              <a href="/" class="logo">
+                <img src="/static/images/logo-lc-resine.png" alt="L&C Résine" />
+              </a>
               
               <button class="menu-toggle" aria-label="Menu">
                 <i class="fas fa-bars"></i>
@@ -71,8 +73,8 @@ export const renderer = jsxRenderer(({ children, title, showHeader = true, showF
             <div class="footer-container">
               <div class="footer-grid">
                 <div class="footer-section">
-                  <h4>L&C Résine</h4>
-                  <p>Experts en revêtements de sols en résine depuis XX ans.</p>
+                  <img src="/static/images/logo-lc-resine.png" alt="L&C Résine" style="height: 80px; margin-bottom: 1rem;" />
+                  <p>Experts en revêtements de sols en résine.</p>
                   <div class="social-links">
                     <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
                     <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
