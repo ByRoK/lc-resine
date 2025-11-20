@@ -9,7 +9,7 @@ Site web moderne et multi-pages pour **L&C Résine**, spécialisée dans l'appli
 ## 🌐 URLs
 
 ### Développement (Sandbox)
-- **URL publique** : https://3000-ilq0pdknajhf66lmd8uqg-dfc00ec5.sandbox.novita.ai
+- **URL publique** : https://3000-ilq0pdknajhf66lmd8uqg-b32ec7bb.sandbox.novita.ai
 
 ### Production (À déployer)
 - **À venir** : Cloudflare Pages
@@ -104,6 +104,11 @@ Site web moderne et multi-pages pour **L&C Résine**, spécialisée dans l'appli
 - [x] Galerie de réalisations avec témoignages
 - [x] Guide d'entretien complet
 - [x] Formulaire de contact simplifié
+- [x] **9 images AI professionnelles intégrées** (23.91 MB total)
+  - 3 images sol résine intérieur
+  - 2 images sol résine garage
+  - 2 images moquette de pierre piscine
+  - 2 images moquette de pierre terrasse
 
 ### ✅ Fonctionnalités Techniques
 - [x] Formulaires de contact avec validation
@@ -170,7 +175,24 @@ pm2 delete lc-resine
 
 ### Accès au Site
 - **Local** : http://localhost:3000
-- **Sandbox** : https://3000-ilq0pdknajhf66lmd8uqg-dfc00ec5.sandbox.novita.ai
+- **Sandbox** : https://3000-ilq0pdknajhf66lmd8uqg-b32ec7bb.sandbox.novita.ai
+
+### Pages avec Images AI Intégrées
+1. **Accueil Particuliers** (`/particuliers`):
+   - Hero : `sol-resine-interieur-1.jpg`
+   - Section "Espaces sublimés" : `sol-resine-interieur-2.jpg`
+   - Section "Moquette de pierre" : `moquette-pierre-piscine-1.jpg`
+
+2. **Moquette de Pierre** (`/particuliers/moquette-pierre`):
+   - Nouvelle galerie "Nos Réalisations" avec 4 images :
+     * Piscines : `moquette-pierre-piscine-1.jpg`, `moquette-pierre-piscine-2.jpg`
+     * Terrasses : `moquette-pierre-terrasse-1.jpg`, `moquette-pierre-terrasse-2.jpg`
+
+3. **Réalisations Particuliers** (`/particuliers/realisations`):
+   - Galerie organisée par catégories (9 images) :
+     * **Intérieurs** (3) : `sol-resine-interieur-1/2/3.jpg`
+     * **Garages** (2) : `sol-resine-garage-1/2.jpg`
+     * **Extérieurs** (4) : `moquette-pierre-piscine-1/2.jpg`, `moquette-pierre-terrasse-1/2.jpg`
 
 ### Scripts Disponibles
 ```bash
@@ -190,12 +212,25 @@ npm run git:commit       # Commit git
 ```
 webapp/
 ├── src/
-│   ├── index.tsx           # Routes et pages principales
+│   ├── index.tsx           # Routes et pages principales (5,800+ lignes)
 │   └── renderer.tsx        # Layout HTML avec header/footer
 ├── public/
 │   └── static/
-│       ├── style.css       # Styles CSS principaux
-│       └── app.js          # JavaScript interactif
+│       ├── style.css       # Styles CSS principaux (2,041+ lignes)
+│       ├── app.js          # JavaScript interactif
+│       └── images/
+│           ├── logo-lc-resine.png         # Logo officiel
+│           ├── realisations/              # Photos réalisations réelles (10 images)
+│           └── generated/                 # Images AI professionnelles (9 images, 23.91 MB)
+│               ├── sol-resine-interieur-1.jpg  (1.83 MB)
+│               ├── sol-resine-interieur-2.jpg  (1.71 MB)
+│               ├── sol-resine-interieur-3.jpg  (1.62 MB)
+│               ├── sol-resine-garage-1.jpg     (3.02 MB)
+│               ├── sol-resine-garage-2.jpg     (2.58 MB)
+│               ├── moquette-pierre-piscine-1.jpg    (4.07 MB)
+│               ├── moquette-pierre-piscine-2.jpg    (3.46 MB)
+│               ├── moquette-pierre-terrasse-1.jpg   (2.10 MB)
+│               └── moquette-pierre-terrasse-2.jpg   (3.52 MB)
 ├── dist/                   # Build de production (généré)
 ├── ecosystem.config.cjs    # Configuration PM2
 ├── package.json            # Dépendances et scripts
@@ -294,6 +329,48 @@ Pour toute question technique ou modification du site, contactez l'équipe de d�
 
 ---
 
-**Dernière mise à jour** : 2025-11-19
-**Version** : 1.0.0
+**Dernière mise à jour** : 2025-11-20
+**Version** : 1.1.0
 **Statut** : ✅ Développement terminé - Prêt pour le déploiement
+
+## 📸 Images AI Intégrées (v1.1.0)
+
+### Résumé
+- **Total** : 9 images professionnelles générées par IA
+- **Taille** : 23.91 MB (moyenne : 2.66 MB/image)
+- **Qualité** : Haute résolution, réalistes, adaptées au contexte
+- **Emplacement** : `/public/static/images/generated/`
+
+### Catégories d'Images
+
+#### Sol Résine - Intérieurs (3 images)
+- `sol-resine-interieur-1.jpg` (1.83 MB) - Intérieur moderne élégant
+- `sol-resine-interieur-2.jpg` (1.71 MB) - Salon contemporain
+- `sol-resine-interieur-3.jpg` (1.62 MB) - Espace de vie épuré
+
+#### Sol Résine - Garages (2 images)
+- `sol-resine-garage-1.jpg` (3.02 MB) - Garage résidentiel professionnel
+- `sol-resine-garage-2.jpg` (2.58 MB) - Revêtement ultra-résistant
+
+#### Moquette de Pierre - Piscines (2 images)
+- `moquette-pierre-piscine-1.jpg` (4.07 MB) - Plage de piscine drainante
+- `moquette-pierre-piscine-2.jpg` (3.46 MB) - Contour piscine naturel
+
+#### Moquette de Pierre - Terrasses (2 images)
+- `moquette-pierre-terrasse-1.jpg` (2.10 MB) - Terrasse extérieure élégante
+- `moquette-pierre-terrasse-2.jpg` (3.52 MB) - Terrasse contemporaine durable
+
+### Utilisation par Page
+
+| Page | Nombre d'images | Images utilisées |
+|------|-----------------|------------------|
+| Accueil Particuliers | 3 | interieur-1, interieur-2, piscine-1 |
+| Moquette de Pierre | 4 | piscine-1/2, terrasse-1/2 |
+| Réalisations Particuliers | 9 | Toutes les images (3 catégories) |
+
+### Avantages
+✅ Aspect professionnel et cohérent  
+✅ Illustrations réalistes des produits  
+✅ Diversité des applications (intérieur, garage, extérieur)  
+✅ Qualité optimale pour le web (haute résolution)  
+✅ Organisation claire par catégories
