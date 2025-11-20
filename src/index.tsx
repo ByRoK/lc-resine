@@ -65,30 +65,6 @@ app.get('/professionnels', (c) => {
         </div>
       </div>
       
-      {/* Section stats */}
-      <section class="stats-section">
-        <div class="container">
-          <div class="stats-grid">
-            <div class="stat-item">
-              <div class="stat-number">15+</div>
-              <div class="stat-label">Années d'expertise</div>
-            </div>
-            <div class="stat-item">
-              <div class="stat-number">500+</div>
-              <div class="stat-label">Projets réalisés</div>
-            </div>
-            <div class="stat-item">
-              <div class="stat-number">100%</div>
-              <div class="stat-label">Conformité normes</div>
-            </div>
-            <div class="stat-item">
-              <div class="stat-number">24h</div>
-              <div class="stat-label">Réponse garantie</div>
-            </div>
-          </div>
-        </div>
-      </section>
-      
       {/* Section avantages */}
       <section class="section">
         <div class="container">
