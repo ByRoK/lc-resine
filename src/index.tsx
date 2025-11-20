@@ -467,7 +467,7 @@ app.get('/professionnels/process', (c) => {
       
       <section class="section">
         <div class="container">
-          <div class="card">
+          <div class="card" style="text-align: center;">
             <h2>Étapes d'intervention</h2>
             <div style="display: grid; gap: 1.5rem; margin-top: 1.5rem;">
               <div>
