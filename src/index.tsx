@@ -983,31 +983,14 @@ app.get('/particuliers/moquette-pierre', (c) => {
           
           <div class="card mt-3">
             <h3>Coloris disponibles</h3>
-            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1rem; margin-top: 1rem;">
-              <div style="text-align: center;">
-                <div style="height: 80px; background: linear-gradient(135deg, #f5f5f5 0%, #d4d4d4 100%); border-radius: 0.5rem; margin-bottom: 0.5rem;"></div>
-                <p>Blanc Carrare</p>
-              </div>
-              <div style="text-align: center;">
-                <div style="height: 80px; background: linear-gradient(135deg, #d4a373 0%, #a67c52 100%); border-radius: 0.5rem; margin-bottom: 0.5rem;"></div>
-                <p>Jaune Doré</p>
-              </div>
-              <div style="text-align: center;">
-                <div style="height: 80px; background: linear-gradient(135deg, #8b7355 0%, #5d4a3a 100%); border-radius: 0.5rem; margin-bottom: 0.5rem;"></div>
-                <p>Brun Cigale</p>
-              </div>
-              <div style="text-align: center;">
-                <div style="height: 80px; background: linear-gradient(135deg, #4a5568 0%, #2d3748 100%); border-radius: 0.5rem; margin-bottom: 0.5rem;"></div>
-                <p>Noir Basalte</p>
-              </div>
-              <div style="text-align: center;">
-                <div style="height: 80px; background: linear-gradient(135deg, #dc2626 0%, #991b1b 100%); border-radius: 0.5rem; margin-bottom: 0.5rem;"></div>
-                <p>Rouge Rosso</p>
-              </div>
-              <div style="text-align: center;">
-                <div style="height: 80px; background: linear-gradient(135deg, #059669 0%, #047857 100%); border-radius: 0.5rem; margin-bottom: 0.5rem;"></div>
-                <p>Vert Alpi</p>
-              </div>
+            <p style="margin-top: 1rem; color: var(--color-gray-600);">Large choix de granulats naturels pour s'adapter à tous vos projets d'aménagement extérieur</p>
+            <div style="margin-top: 1.5rem;">
+              <img src="/static/images/coloris-moquette-pierre.jpg" alt="Coloris disponibles pour moquette de pierre" style="width: 100%; border-radius: var(--border-radius); box-shadow: var(--shadow-lg);" />
+            </div>
+            <div style="margin-top: 1rem;">
+              <p style="font-size: 0.875rem; color: var(--color-gray-600); text-align: center;">
+                <strong>12 coloris disponibles :</strong> Blanc, Beige, Caramel, Bois Clair, Bois, Corail, Beige Corail, Bleu Ciel Gris Foncé, Bleu Ciel, Gris Bleuté, Gris Foncé, Noir
+              </p>
             </div>
           </div>
           
