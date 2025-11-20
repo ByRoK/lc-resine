@@ -384,18 +384,18 @@ app.get('/professionnels/realisations', (c) => {
             </div>
             
             <div class="gallery-item">
-              <img src="/static/images/realisations/realisation-pro-04.jpg" alt="Finition sol résine" />
+              <img src="/static/images/realisations/bassin-aludium-1.jpg" alt="Bassin Aludium rénové" />
               <div class="gallery-overlay">
-                <h4>Finition professionnelle</h4>
-                <p>Application méticuleuse pour résultat optimal</p>
+                <h4>Bassin de traitement Aludium</h4>
+                <p>Rénovation complète avec résine époxy haute résistance</p>
               </div>
             </div>
             
             <div class="gallery-item">
-              <img src="/static/images/realisations/realisation-pro-05.jpg" alt="Application résine rouleau" />
+              <img src="/static/images/realisations/bassin-aludium-1.jpg" alt="Bassin industriel revêtement résine" />
               <div class="gallery-overlay">
-                <h4>Technique d'application</h4>
-                <p>Application professionnelle au rouleau</p>
+                <h4>Bassin étanche haute performance</h4>
+                <p>Résistance chimique garantie 10 ans</p>
               </div>
             </div>
             
@@ -440,8 +440,11 @@ app.get('/professionnels/realisations', (c) => {
             </div>
           </div>
           
-          <div class="card mt-3" style="max-width: 800px; margin-left: auto; margin-right: auto;">
-            <h3>Exemple de projet : Rénovation bassin Aludium</h3>
+          <div class="card mt-3" style="max-width: 800px; margin-left: auto; margin-right: auto; text-align: center;">
+            <h3>Premier projet : Rénovation bassin Aludium</h3>
+            <div style="margin: 1.5rem 0;">
+              <img src="/static/images/realisations/bassin-aludium-1.jpg" alt="Bassin Aludium après rénovation" style="width: 100%; max-width: 600px; border-radius: var(--border-radius); box-shadow: var(--shadow-lg);" />
+            </div>
             <p><strong>Contexte :</strong> Bassin de traitement de surface nécessitant une rénovation complète.</p>
             <p><strong>Problème initial :</strong> Dégradation du revêtement ancien, attaque chimique, risques de fuite.</p>
             <p><strong>Solution appliquée :</strong> Décapage complet, préparation du support, application d'une résine époxy haute résistance chimique en 3 couches.</p>
