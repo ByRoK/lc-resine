@@ -1199,7 +1199,7 @@ app.get('/particuliers/entretien', (c) => {
       
       <section class="section">
         <div class="container">
-          <div class="card-grid">
+          <div class="card-grid-2col">
             <div class="card">
               <div class="card-icon">🧹</div>
               <h3>Nettoyage quotidien</h3>

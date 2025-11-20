@@ -553,6 +553,21 @@ header.scrolled {
   }
 }
 
+/* Grid 2 colonnes pour certaines pages (ex: Entretien) */
+.card-grid-2col {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: var(--spacing-lg);
+  margin-top: var(--spacing-xl);
+  max-width: 100%;
+}
+
+@media (min-width: 768px) {
+  .card-grid-2col {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+}
+
 .card {
   background: var(--color-white);
   border-radius: var(--border-radius);
