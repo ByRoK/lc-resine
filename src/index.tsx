@@ -992,23 +992,64 @@ app.get('/particuliers/realisations', (c) => {
             </div>
           </div>
           
-          <div class="card mt-3" style="max-width: 800px; margin-left: auto; margin-right: auto;">
-            <h3>Témoignages clients</h3>
-            <div style="display: grid; gap: 1.5rem; margin-top: 1.5rem;">
-              <blockquote style="border-left: 4px solid var(--color-blue); padding-left: 1rem;">
-                <p>"Équipe professionnelle et résultat magnifique ! Notre terrasse est transformée."</p>
-                <footer>— Marie D., Lyon</footer>
-              </blockquote>
-              
-              <blockquote style="border-left: 4px solid var(--color-blue); padding-left: 1rem;">
-                <p>"Travail soigné et respect des délais. Je recommande vivement L&C Résine."</p>
-                <footer>— Pierre L., Grenoble</footer>
-              </blockquote>
-              
-              <blockquote style="border-left: 4px solid var(--color-blue); padding-left: 1rem;">
-                <p>"Notre garage n'a jamais été aussi beau ! Facile à nettoyer et très résistant."</p>
-                <footer>— Sophie M., Chambéry</footer>
-              </blockquote>
+          <div class="section-title mt-4">
+            <div class="section-title-small">Avis Clients</div>
+            <h2>Ce que nos clients disent de nous</h2>
+          </div>
+          
+          <div class="testimonials-grid">
+            <div class="testimonial-card">
+              <div class="testimonial-rating">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+              </div>
+              <p class="testimonial-text">"Équipe professionnelle et résultat magnifique ! Notre terrasse est transformée. La moquette de pierre est exactement ce que nous souhaitions."</p>
+              <div class="testimonial-author">
+                <div class="testimonial-avatar">MD</div>
+                <div>
+                  <div class="testimonial-name">Marie D.</div>
+                  <div class="testimonial-location">Lyon</div>
+                </div>
+              </div>
+            </div>
+            
+            <div class="testimonial-card">
+              <div class="testimonial-rating">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+              </div>
+              <p class="testimonial-text">"Travail soigné et respect des délais. Je recommande vivement L&C Résine pour leur professionnalisme et la qualité de leur travail."</p>
+              <div class="testimonial-author">
+                <div class="testimonial-avatar">PL</div>
+                <div>
+                  <div class="testimonial-name">Pierre L.</div>
+                  <div class="testimonial-location">Grenoble</div>
+                </div>
+              </div>
+            </div>
+            
+            <div class="testimonial-card">
+              <div class="testimonial-rating">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+              </div>
+              <p class="testimonial-text">"Notre garage n'a jamais été aussi beau ! Facile à nettoyer et très résistant. Un investissement qui en vaut vraiment la peine."</p>
+              <div class="testimonial-author">
+                <div class="testimonial-avatar">SM</div>
+                <div>
+                  <div class="testimonial-name">Sophie M.</div>
+                  <div class="testimonial-location">Chambéry</div>
+                </div>
+              </div>
             </div>
           </div>
         </div>
