@@ -1070,6 +1070,14 @@ app.get('/particuliers/realisations', (c) => {
                 <p>Finition antidérapante et durable</p>
               </div>
             </div>
+            
+            <div class="gallery-item">
+              <img src="/static/images/realisations/sol-resine-granulat-garage.jpg" alt="Sol résine effet granulat garage" />
+              <div class="gallery-overlay">
+                <h4>Garage effet granulat</h4>
+                <p>Finition décorative et robuste</p>
+              </div>
+            </div>
           </div>
 
           {/* Moquette de Pierre - Extérieurs */}
