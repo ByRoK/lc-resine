@@ -618,7 +618,7 @@ app.get('/particuliers', (c) => {
       {/* Hero avec grande image immersive */}
       <div class="hero">
         <img src="/static/images/generated/sol-resine-interieur-1.jpg" alt="Sol résine intérieur moderne" class="hero-image" />
-        <div class="hero-content">
+        <div class="hero-content centered">
           <h1>Transformez votre maison avec des sols en résine élégants et durables</h1>
           <p>Intérieurs, terrasses, garages, escaliers... Découvrez des revêtements esthétiques et faciles d'entretien pour tous vos espaces de vie.</p>
           <div class="btn-group" style="margin-top: 2rem;">
