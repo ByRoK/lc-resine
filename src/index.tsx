@@ -1245,7 +1245,7 @@ app.get('/particuliers/entretien', (c) => {
             </div>
           </div>
           
-          <div class="card mt-3">
+          <div class="card mt-3" style="text-align: center;">
             <h3>Conseils d'entretien par saison</h3>
             <div style="display: grid; gap: 1rem; margin-top: 1rem;">
               <div>
