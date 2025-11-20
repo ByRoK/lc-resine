@@ -661,7 +661,7 @@ app.get('/particuliers', (c) => {
             <div class="feature-box">
               <div class="feature-box-icon"><i class="fas fa-clock"></i></div>
               <h3>Pose rapide</h3>
-              <p>Intervention en quelques jours seulement. Séchage rapide pour une remise en service express de votre espace.</p>
+              <p>Pose rapide et séchage express. Remise en service de votre espace en quelques jours seulement.</p>
             </div>
             <div class="feature-box">
               <div class="feature-box-icon"><i class="fas fa-euro-sign"></i></div>
