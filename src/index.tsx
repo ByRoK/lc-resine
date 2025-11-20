@@ -972,7 +972,7 @@ app.get('/particuliers/moquette-pierre', (c) => {
             </div>
           </div>
           
-          <div class="card mt-3">
+          <div class="card mt-3" style="text-align: center;">
             <h3>Utilisations</h3>
             <div style="display: grid; gap: 1rem; margin-top: 1rem;">
               <p><strong>🏊 Plages de piscine :</strong> Surface antidérapante et drainante, confort pieds nus.</p>
