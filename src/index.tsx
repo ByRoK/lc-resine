@@ -622,7 +622,7 @@ app.get('/particuliers', (c) => {
           <h1>Transformez votre maison avec des sols en résine élégants et durables</h1>
           <p>Intérieurs, terrasses, garages, escaliers... Découvrez des revêtements esthétiques et faciles d'entretien pour tous vos espaces de vie.</p>
           <div class="btn-group" style="margin-top: 2rem;">
-            <a href="/particuliers/contact" class="btn btn-primary btn-large">Demander un devis gratuit</a>
+            <a href="/particuliers/contact" class="btn btn-primary-outline btn-large">Demander un devis gratuit</a>
             <a href="/particuliers/revetements" class="btn btn-white btn-large">Découvrir nos revêtements</a>
           </div>
         </div>
