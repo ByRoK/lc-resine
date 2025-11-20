@@ -429,17 +429,18 @@ header.scrolled {
 
 /* Split page (page d'accueil) */
 .split-container {
-  min-height: 100vh;
+  height: 100vh;
   display: flex;
   flex-direction: column;
-  padding-top: 80px;
+  overflow: hidden;
 }
 
 .split-header {
   text-align: center;
-  padding: var(--spacing-2xl) var(--spacing-lg);
+  padding: var(--spacing-xl) var(--spacing-lg);
   background: var(--gradient-overlay);
   color: var(--color-white);
+  flex-shrink: 0;
 }
 
 .split-header h1 {
@@ -1011,11 +1012,11 @@ footer {
   
   /* Split page mobile */
   .split-container {
-    padding-top: 65px;
+    height: 100vh;
   }
   
   .split-header {
-    padding: var(--spacing-lg) var(--spacing-md);
+    padding: var(--spacing-md) var(--spacing-md);
   }
   
   .split-header h1 {
@@ -1024,11 +1025,11 @@ footer {
   
   .split-choices {
     grid-template-columns: 1fr;
+    flex: 1;
   }
   
   .split-choice {
-    padding: var(--spacing-xl) var(--spacing-md);
-    min-height: 50vh;
+    padding: var(--spacing-lg) var(--spacing-md);
   }
   
   .split-icon {
