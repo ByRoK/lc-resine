@@ -54,7 +54,7 @@ app.get('/professionnels', (c) => {
     <>
       {/* Hero avec grande image immersive */}
       <div class="hero">
-        <img src="/static/images/placeholders/hero-industrial.jpg" alt="Industrial Flooring" class="hero-image" />
+        <img src="/static/images/realisations/realisation-pro-01.jpg" alt="Industrial Flooring" class="hero-image" />
         <div class="hero-content">
           <h1>Solutions professionnelles de revêtements en résine haute performance</h1>
           <p>Expertise technique pour l'industrie, l'aéronautique, l'agroalimentaire et le pharmaceutique. Des sols durables qui répondent aux normes les plus exigeantes.</p>
@@ -138,7 +138,7 @@ app.get('/professionnels', (c) => {
         <div class="container">
           <div class="image-text-section">
             <div class="image-text-image">
-              <img src="/static/images/placeholders/industrial-floor-1.jpg" alt="Industrial Flooring Application" />
+              <img src="/static/images/realisations/realisation-pro-02.jpg" alt="Industrial Flooring Application" />
             </div>
             <div class="image-text-content">
               <h2>Des solutions adaptées à chaque secteur</h2>
@@ -608,7 +608,7 @@ app.get('/particuliers', (c) => {
     <>
       {/* Hero avec grande image immersive */}
       <div class="hero">
-        <img src="/static/images/placeholders/modern-home.jpg" alt="Modern Home Flooring" class="hero-image" />
+        <img src="/static/images/realisations/realisation-pro-03.jpg" alt="Modern Home Flooring" class="hero-image" />
         <div class="hero-content">
           <h1>Transformez votre maison avec des sols en résine élégants et durables</h1>
           <p>Intérieurs, terrasses, garages, escaliers... Découvrez des revêtements esthétiques et faciles d'entretien pour tous vos espaces de vie.</p>
@@ -668,7 +668,7 @@ app.get('/particuliers', (c) => {
         <div class="container">
           <div class="image-text-section reverse">
             <div class="image-text-image">
-              <img src="/static/images/placeholders/modern-interior.jpg" alt="Modern Interior" />
+              <img src="/static/images/realisations/realisation-pro-04.jpg" alt="Modern Interior" />
             </div>
             <div class="image-text-content">
               <h2>Des espaces sublimés par la résine</h2>
@@ -734,7 +734,7 @@ app.get('/particuliers', (c) => {
         <div class="container">
           <div class="image-text-section">
             <div class="image-text-image">
-              <img src="/static/images/placeholders/industrial-floor-2.jpg" alt="Stone Carpet" />
+              <img src="/static/images/realisations/realisation-pro-05.jpg" alt="Stone Carpet" />
             </div>
             <div class="image-text-content">
               <h2>La moquette de pierre : le must pour l'extérieur</h2>

@@ -327,7 +327,7 @@ header.scrolled {
   margin-bottom: var(--spacing-md);
 }
 
-/* Boutons - Style Sika professionnel */
+/* Boutons - Style multicolore avec gradient L&C Résine */
 .btn {
   display: inline-flex;
   align-items: center;
@@ -347,17 +347,16 @@ header.scrolled {
 }
 
 .btn-primary {
-  background: var(--color-accent);
+  background: var(--gradient-main);
   color: var(--color-white);
   box-shadow: var(--shadow-md);
-  border-color: var(--color-accent);
+  border: none;
 }
 
 .btn-primary:hover {
-  background: var(--color-accent-hover);
-  border-color: var(--color-accent-hover);
   transform: translateY(-2px);
-  box-shadow: var(--shadow-lg);
+  box-shadow: var(--shadow-xl);
+  opacity: 0.95;
 }
 
 .btn-primary:active {
@@ -1395,7 +1394,10 @@ footer {
   content: '✓';
   position: absolute;
   left: 0;
-  color: var(--color-accent);
+  background: var(--gradient-main);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
   font-weight: var(--font-weight-bold);
   font-size: 1.25rem;
 }
@@ -1484,7 +1486,6 @@ footer {
 .stat-number {
   font-size: 3.5rem;
   font-weight: var(--font-weight-extrabold);
-  color: var(--color-accent);
   line-height: 1;
   margin-bottom: var(--spacing-sm);
   background: var(--gradient-main);
@@ -1526,14 +1527,14 @@ footer {
   left: 0;
   width: 4px;
   height: 0;
-  background: var(--color-accent);
+  background: var(--gradient-main);
   transition: height 0.3s ease;
 }
 
 .feature-box:hover {
   transform: translateY(-8px);
   box-shadow: var(--shadow-xl);
-  border-color: var(--color-accent);
+  border-color: var(--color-blue);
 }
 
 .feature-box:hover::before {
@@ -1546,7 +1547,7 @@ footer {
   display: flex;
   align-items: center;
   justify-content: center;
-  background: linear-gradient(135deg, var(--color-accent) 0%, var(--color-accent-light) 100%);
+  background: var(--gradient-main);
   border-radius: var(--border-radius);
   color: var(--color-white);
   font-size: 2rem;
@@ -1578,7 +1579,10 @@ footer {
 .section-title-small {
   font-size: 0.875rem;
   font-weight: var(--font-weight-bold);
-  color: var(--color-accent);
+  background: var(--gradient-main);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
   text-transform: uppercase;
   letter-spacing: 0.1em;
   margin-bottom: var(--spacing-sm);
