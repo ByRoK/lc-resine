@@ -344,6 +344,8 @@ header.scrolled {
   letter-spacing: 0.01em;
   text-transform: none;
   white-space: nowrap;
+  min-height: 3.5rem;
+  line-height: 1.5;
 }
 
 .btn-primary {
@@ -396,6 +398,7 @@ header.scrolled {
   padding: 1.25rem 3rem;
   font-size: 1.125rem;
   font-weight: var(--font-weight-bold);
+  min-height: 4rem;
 }
 
 /* Split page (page d'accueil) */
