@@ -916,7 +916,7 @@ app.get('/particuliers/moquette-pierre', (c) => {
             <p>La moquette de pierre est un revêtement composé de granulats naturels (marbre, quartz) liés par une résine. Elle offre un aspect minéral naturel tout en étant parfaitement drainante.</p>
           </div>
           
-          <div class="card-grid mt-3">
+          <div class="card-grid-2col mt-3">
             <div class="card">
               <div class="card-icon">🌊</div>
               <h3>Drainant</h3>
