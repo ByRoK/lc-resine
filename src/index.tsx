@@ -703,7 +703,7 @@ app.get('/particuliers', (c) => {
             <h2>La résine s'adapte à tous vos espaces</h2>
           </div>
           
-          <div class="card-grid">
+          <div class="card-grid-2col">
             <div class="card">
               <div class="card-icon"><i class="fas fa-couch"></i></div>
               <h3>Intérieurs</h3>
