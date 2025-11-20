@@ -10,7 +10,7 @@ export const renderer = jsxRenderer(({ children, title, showHeader = true, showF
         <meta name="description" content="L&C Résine - Experts en revêtements de sols en résine pour professionnels et particuliers" />
         
         {/* Favicon */}
-        <link rel="icon" type="image/png" href="/static/images/logo-lc-resine.png" />
+        <link rel="icon" type="image/svg+xml" href="/static/images/logo-lc-resine.svg" />
         
         {/* Styles */}
         <link href="/static/style.css" rel="stylesheet" />
@@ -23,7 +23,7 @@ export const renderer = jsxRenderer(({ children, title, showHeader = true, showF
           <header>
             <div class="header-container">
               <a href="/" class="logo">
-                <img src="/static/images/logo-lc-resine.png" alt="L&C Résine" />
+                <img src="/static/images/logo-lc-resine.svg" alt="L&C Résine" />
               </a>
               
               <button class="menu-toggle" aria-label="Menu">
@@ -73,7 +73,7 @@ export const renderer = jsxRenderer(({ children, title, showHeader = true, showF
             <div class="footer-container">
               <div class="footer-grid">
                 <div class="footer-section">
-                  <img src="/static/images/logo-lc-resine.png" alt="L&C Résine" style="height: 80px; margin-bottom: 1rem;" />
+                  <img src="/static/images/logo-lc-resine.svg" alt="L&C Résine" style="height: 80px; margin-bottom: 1rem;" />
                   <p>Experts en revêtements de sols en résine.</p>
                   <p style="margin-top: 0.5rem; font-size: 0.9rem;">Intervention dans toute la France</p>
                   <div class="social-links">

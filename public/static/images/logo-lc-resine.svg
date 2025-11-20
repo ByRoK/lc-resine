@@ -1,0 +1,36 @@
+<svg width="400" height="200" viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Fond blanc (optionnel) -->
+  <rect width="400" height="200" fill="white"/>
+  
+  <!-- Texte L&C -->
+  <text x="50" y="90" font-family="Arial, sans-serif" font-size="52" font-weight="bold" fill="#1a2847">L&amp;C</text>
+  
+  <!-- Texte RÉSINE -->
+  <text x="50" y="145" font-family="Arial, sans-serif" font-size="52" font-weight="bold" fill="#1a2847">RÉSINE</text>
+  
+  <!-- Rouleau de peinture simplifié -->
+  <g transform="translate(20, 160)">
+    <!-- Manche du rouleau -->
+    <rect x="0" y="0" width="35" height="8" rx="4" fill="#1a2847"/>
+    <!-- Rouleau -->
+    <rect x="30" y="-3" width="15" height="14" rx="2" fill="#1a2847"/>
+  </g>
+  
+  <!-- Vague gradient (simplifié) -->
+  <defs>
+    <linearGradient id="waveGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#06b6d4;stop-opacity:1" />
+      <stop offset="33%" style="stop-color:#2563eb;stop-opacity:1" />
+      <stop offset="66%" style="stop-color:#8b5cf6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ec4899;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Vague -->
+  <path d="M 60 170 Q 120 155, 180 165 T 300 160 L 300 185 L 60 185 Z" 
+        fill="url(#waveGradient)" opacity="0.9"/>
+  
+  <!-- Deuxième vague plus discrète -->
+  <path d="M 65 178 Q 140 168, 200 175 T 310 172 L 310 190 L 65 190 Z" 
+        fill="url(#waveGradient)" opacity="0.6"/>
+</svg>
