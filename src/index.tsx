@@ -763,75 +763,99 @@ app.get('/particuliers/revetements', (c) => {
         <div class="container">
           <div class="card-grid">
             <div class="card">
-              <div class="card-icon">🏠</div>
-              <h3>Résine intérieure décorative</h3>
-              <p>Effet béton ciré, lissé ou quartz pour vos pièces de vie. Finition mate ou brillante selon vos préférences.</p>
-              <ul style="margin: 1rem 0; padding-left: 1.5rem;">
-                <li>Effet béton ciré</li>
-                <li>Finition personnalisable</li>
-                <li>Large palette de couleurs</li>
-              </ul>
-              <a href="/particuliers/contact" class="btn btn-primary">Demander un devis</a>
+              <div class="card-content">
+                <div class="card-icon">🏠</div>
+                <h3>Résine intérieure décorative</h3>
+                <p>Effet béton ciré, lissé ou quartz pour vos pièces de vie. Finition mate ou brillante selon vos préférences.</p>
+                <ul style="margin: 1rem 0; padding-left: 1.5rem;">
+                  <li>Effet béton ciré</li>
+                  <li>Finition personnalisable</li>
+                  <li>Large palette de couleurs</li>
+                </ul>
+              </div>
+              <div class="card-actions">
+                <a href="/particuliers/contact" class="btn btn-primary" style="width: 100%;">Demander un devis</a>
+              </div>
             </div>
             
             <div class="card">
-              <div class="card-icon">☀️</div>
-              <h3>Résine extérieure</h3>
-              <p>Résistance aux UV et intempéries. Idéal pour terrasses et plages de piscine. Surface antidérapante.</p>
-              <ul style="margin: 1rem 0; padding-left: 1.5rem;">
-                <li>Résistant aux UV</li>
-                <li>Antidérapant</li>
-                <li>Entretien facile</li>
-              </ul>
-              <a href="/particuliers/contact" class="btn btn-primary">Demander un devis</a>
+              <div class="card-content">
+                <div class="card-icon">☀️</div>
+                <h3>Résine extérieure</h3>
+                <p>Résistance aux UV et intempéries. Idéal pour terrasses et plages de piscine. Surface antidérapante.</p>
+                <ul style="margin: 1rem 0; padding-left: 1.5rem;">
+                  <li>Résistant aux UV</li>
+                  <li>Antidérapant</li>
+                  <li>Entretien facile</li>
+                </ul>
+              </div>
+              <div class="card-actions">
+                <a href="/particuliers/contact" class="btn btn-primary" style="width: 100%;">Demander un devis</a>
+              </div>
             </div>
             
             <div class="card">
-              <div class="card-icon">✨</div>
-              <h3>Effet quartz / béton ciré</h3>
-              <p>Aspect minéral haut de gamme. Texture lisse et élégante. Parfait pour les espaces modernes.</p>
-              <ul style="margin: 1rem 0; padding-left: 1.5rem;">
-                <li>Look contemporain</li>
-                <li>Surface lisse</li>
-                <li>Facilité d'entretien</li>
-              </ul>
-              <a href="/particuliers/contact" class="btn btn-primary">Demander un devis</a>
+              <div class="card-content">
+                <div class="card-icon">✨</div>
+                <h3>Effet quartz / béton ciré</h3>
+                <p>Aspect minéral haut de gamme. Texture lisse et élégante. Parfait pour les espaces modernes.</p>
+                <ul style="margin: 1rem 0; padding-left: 1.5rem;">
+                  <li>Look contemporain</li>
+                  <li>Surface lisse</li>
+                  <li>Facilité d'entretien</li>
+                </ul>
+              </div>
+              <div class="card-actions">
+                <a href="/particuliers/contact" class="btn btn-primary" style="width: 100%;">Demander un devis</a>
+              </div>
             </div>
             
             <div class="card">
-              <div class="card-icon">🪜</div>
-              <h3>Résine sur escaliers</h3>
-              <p>Rénovation complète d'escaliers béton ou bois. Finition antidérapante pour la sécurité.</p>
-              <ul style="margin: 1rem 0; padding-left: 1.5rem;">
-                <li>Rénovation rapide</li>
-                <li>Antidérapant sécurisé</li>
-                <li>Personnalisable</li>
-              </ul>
-              <a href="/particuliers/contact" class="btn btn-primary">Demander un devis</a>
+              <div class="card-content">
+                <div class="card-icon">🪜</div>
+                <h3>Résine sur escaliers</h3>
+                <p>Rénovation complète d'escaliers béton ou bois. Finition antidérapante pour la sécurité.</p>
+                <ul style="margin: 1rem 0; padding-left: 1.5rem;">
+                  <li>Rénovation rapide</li>
+                  <li>Antidérapant sécurisé</li>
+                  <li>Personnalisable</li>
+                </ul>
+              </div>
+              <div class="card-actions">
+                <a href="/particuliers/contact" class="btn btn-primary" style="width: 100%;">Demander un devis</a>
+              </div>
             </div>
             
             <div class="card">
-              <div class="card-icon">🎨</div>
-              <h3>Bordures décoratives</h3>
-              <p>Délimitations et motifs personnalisés. Ajoutez une touche unique à vos sols.</p>
-              <ul style="margin: 1rem 0; padding-left: 1.5rem;">
-                <li>Motifs sur mesure</li>
-                <li>Délimitation zones</li>
-                <li>Créativité illimitée</li>
-              </ul>
-              <a href="/particuliers/contact" class="btn btn-primary">Demander un devis</a>
+              <div class="card-content">
+                <div class="card-icon">🎨</div>
+                <h3>Bordures décoratives</h3>
+                <p>Délimitations et motifs personnalisés. Ajoutez une touche unique à vos sols.</p>
+                <ul style="margin: 1rem 0; padding-left: 1.5rem;">
+                  <li>Motifs sur mesure</li>
+                  <li>Délimitation zones</li>
+                  <li>Créativité illimitée</li>
+                </ul>
+              </div>
+              <div class="card-actions">
+                <a href="/particuliers/contact" class="btn btn-primary" style="width: 100%;">Demander un devis</a>
+              </div>
             </div>
             
             <div class="card">
-              <div class="card-icon">🔄</div>
-              <h3>Avant / Après</h3>
-              <p>Transformation spectaculaire de vos espaces existants. Résultats garantis et visibles.</p>
-              <ul style="margin: 1rem 0; padding-left: 1.5rem;">
-                <li>Rénovation complète</li>
-                <li>Résultats durables</li>
-                <li>Satisfaction garantie</li>
-              </ul>
-              <a href="/particuliers/realisations" class="btn btn-primary">Voir nos réalisations</a>
+              <div class="card-content">
+                <div class="card-icon">🔄</div>
+                <h3>Avant / Après</h3>
+                <p>Transformation spectaculaire de vos espaces existants. Résultats garantis et visibles.</p>
+                <ul style="margin: 1rem 0; padding-left: 1.5rem;">
+                  <li>Rénovation complète</li>
+                  <li>Résultats durables</li>
+                  <li>Satisfaction garantie</li>
+                </ul>
+              </div>
+              <div class="card-actions">
+                <a href="/particuliers/realisations" class="btn btn-primary" style="width: 100%;">Voir nos réalisations</a>
+              </div>
             </div>
           </div>
         </div>
