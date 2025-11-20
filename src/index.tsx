@@ -56,10 +56,10 @@ app.get('/professionnels', (c) => {
       {/* Hero avec grande image immersive */}
       <div class="hero">
         <img src="/static/images/realisations/realisation-pro-01.jpg" alt="Industrial Flooring" class="hero-image" />
-        <div class="hero-content">
+        <div class="hero-content centered">
           <h1>Solutions professionnelles de revêtements en résine haute performance</h1>
           <p>Expertise technique pour l'industrie, l'aéronautique, l'agroalimentaire et le pharmaceutique. Des sols durables qui répondent aux normes les plus exigeantes.</p>
-          <div style="display: flex; gap: 1rem; margin-top: 2rem; flex-wrap: wrap; align-items: center;">
+          <div class="btn-group" style="margin-top: 2rem;">
             <a href="/professionnels/contact" class="btn btn-primary btn-large">Demander un audit technique</a>
             <a href="/professionnels/prestations" class="btn btn-white btn-large">Découvrir nos prestations</a>
           </div>
@@ -183,7 +183,7 @@ app.get('/professionnels', (c) => {
             <div class="cta-banner-content">
               <h2>Un projet de revêtement industriel ?</h2>
               <p>Nos experts techniques sont à votre écoute pour étudier votre projet et vous proposer la solution la plus adaptée</p>
-              <div style="display: flex; gap: 1rem; justify-content: center; align-items: center; flex-wrap: wrap;">
+              <div class="btn-group">
                 <a href="/professionnels/contact" class="btn btn-primary btn-large">Demander un devis</a>
                 <a href="tel:+33669980169" class="btn btn-white btn-large"><i class="fas fa-phone"></i> 06 69 98 01 69</a>
               </div>
@@ -621,7 +621,7 @@ app.get('/particuliers', (c) => {
         <div class="hero-content">
           <h1>Transformez votre maison avec des sols en résine élégants et durables</h1>
           <p>Intérieurs, terrasses, garages, escaliers... Découvrez des revêtements esthétiques et faciles d'entretien pour tous vos espaces de vie.</p>
-          <div style="display: flex; gap: 1rem; margin-top: 2rem; flex-wrap: wrap; align-items: center;">
+          <div class="btn-group" style="margin-top: 2rem;">
             <a href="/particuliers/contact" class="btn btn-primary btn-large">Demander un devis gratuit</a>
             <a href="/particuliers/revetements" class="btn btn-white btn-large">Découvrir nos revêtements</a>
           </div>
@@ -768,7 +768,7 @@ app.get('/particuliers', (c) => {
             <div class="cta-banner-content">
               <h2>Un projet de rénovation de sol ?</h2>
               <p>Obtenez un devis gratuit et personnalisé en 24h. Nos experts vous conseillent sur la meilleure solution pour votre maison.</p>
-              <div style="display: flex; gap: 1rem; justify-content: center; align-items: center; flex-wrap: wrap;">
+              <div class="btn-group">
                 <a href="/particuliers/contact" class="btn btn-primary btn-large">Demander un devis gratuit</a>
                 <a href="tel:+33669980169" class="btn btn-white btn-large"><i class="fas fa-phone"></i> 06 69 98 01 69</a>
               </div>

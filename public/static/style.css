@@ -258,6 +258,18 @@ header.scrolled {
   color: var(--color-white);
 }
 
+/* Hero content centré pour page Professionnels */
+.hero-content.centered {
+  text-align: center;
+}
+
+.hero-content.centered h1,
+.hero-content.centered p {
+  max-width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
 .hero-content h1 {
   font-size: 3.5rem;
   margin-bottom: var(--spacing-lg);
@@ -425,6 +437,21 @@ header.scrolled {
   font-size: 1.125rem;
   font-weight: var(--font-weight-bold);
   min-height: 4rem;
+}
+
+/* Boutons de même taille dans un conteneur flex */
+.btn-group {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+}
+
+.btn-group .btn {
+  flex: 1;
+  min-width: 200px;
+  max-width: 300px;
 }
 
 /* Split page (page d'accueil) */
