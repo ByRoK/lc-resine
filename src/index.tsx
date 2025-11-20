@@ -210,99 +210,131 @@ app.get('/professionnels/prestations', (c) => {
         <div class="container">
           <div class="card-grid">
             <div class="card">
-              <div class="card-icon">🔵</div>
-              <h3>Revêtement résine époxy</h3>
-              <p>Résistance chimique exceptionnelle, idéal pour les environnements industriels exigeants. Protection durable contre les produits corrosifs.</p>
-              <ul style="margin: 1rem 0; padding-left: 1.5rem;">
-                <li>Résistance chimique supérieure</li>
-                <li>Durabilité 15-20 ans</li>
-                <li>Facile à nettoyer</li>
-              </ul>
-              <a href="/professionnels/contact" class="btn btn-primary">Demander un devis</a>
+              <div class="card-content">
+                <div class="card-icon">🔵</div>
+                <h3>Revêtement résine époxy</h3>
+                <p>Résistance chimique exceptionnelle, idéal pour les environnements industriels exigeants. Protection durable contre les produits corrosifs.</p>
+                <ul style="margin: 1rem 0; padding-left: 1.5rem;">
+                  <li>Résistance chimique supérieure</li>
+                  <li>Durabilité 15-20 ans</li>
+                  <li>Facile à nettoyer</li>
+                </ul>
+              </div>
+              <div class="card-actions">
+                <a href="/professionnels/contact" class="btn btn-primary" style="width: 100%;">Demander un devis</a>
+              </div>
             </div>
             
             <div class="card">
-              <div class="card-icon">🟣</div>
-              <h3>Revêtement résine polyuréthane</h3>
-              <p>Flexibilité et résistance aux chocs thermiques. Parfait pour les zones de production soumises à variations de température.</p>
-              <ul style="margin: 1rem 0; padding-left: 1.5rem;">
-                <li>Flexible et élastique</li>
-                <li>Résiste aux chocs thermiques</li>
-                <li>Adapté zones froides</li>
-              </ul>
-              <a href="/professionnels/contact" class="btn btn-primary">Demander un devis</a>
+              <div class="card-content">
+                <div class="card-icon">🟣</div>
+                <h3>Revêtement résine polyuréthane</h3>
+                <p>Flexibilité et résistance aux chocs thermiques. Parfait pour les zones de production soumises à variations de température.</p>
+                <ul style="margin: 1rem 0; padding-left: 1.5rem;">
+                  <li>Flexible et élastique</li>
+                  <li>Résiste aux chocs thermiques</li>
+                  <li>Adapté zones froides</li>
+                </ul>
+              </div>
+              <div class="card-actions">
+                <a href="/professionnels/contact" class="btn btn-primary" style="width: 100%;">Demander un devis</a>
+              </div>
             </div>
             
             <div class="card">
-              <div class="card-icon">⚠️</div>
-              <h3>Systèmes antidérapants</h3>
-              <p>Sécurité maximale pour vos équipes. Coefficient de friction R10 à R13 selon les besoins.</p>
-              <ul style="margin: 1rem 0; padding-left: 1.5rem;">
-                <li>Normes R10 à R13</li>
-                <li>Zones humides sécurisées</li>
-                <li>Prévention des accidents</li>
-              </ul>
-              <a href="/professionnels/contact" class="btn btn-primary">Demander un devis</a>
+              <div class="card-content">
+                <div class="card-icon">⚠️</div>
+                <h3>Systèmes antidérapants</h3>
+                <p>Sécurité maximale pour vos équipes. Coefficient de friction R10 à R13 selon les besoins.</p>
+                <ul style="margin: 1rem 0; padding-left: 1.5rem;">
+                  <li>Normes R10 à R13</li>
+                  <li>Zones humides sécurisées</li>
+                  <li>Prévention des accidents</li>
+                </ul>
+              </div>
+              <div class="card-actions">
+                <a href="/professionnels/contact" class="btn btn-primary" style="width: 100%;">Demander un devis</a>
+              </div>
             </div>
             
             <div class="card">
-              <div class="card-icon">⚡</div>
-              <h3>Revêtements conducteurs / ESD</h3>
-              <p>Protection contre les décharges électrostatiques pour les environnements sensibles (électronique, salles blanches).</p>
-              <ul style="margin: 1rem 0; padding-left: 1.5rem;">
-                <li>Protection ESD</li>
-                <li>Salles blanches</li>
-                <li>Électronique de précision</li>
-              </ul>
-              <a href="/professionnels/contact" class="btn btn-primary">Demander un devis</a>
+              <div class="card-content">
+                <div class="card-icon">⚡</div>
+                <h3>Revêtements conducteurs / ESD</h3>
+                <p>Protection contre les décharges électrostatiques pour les environnements sensibles (électronique, salles blanches).</p>
+                <ul style="margin: 1rem 0; padding-left: 1.5rem;">
+                  <li>Protection ESD</li>
+                  <li>Salles blanches</li>
+                  <li>Électronique de précision</li>
+                </ul>
+              </div>
+              <div class="card-actions">
+                <a href="/professionnels/contact" class="btn btn-primary" style="width: 100%;">Demander un devis</a>
+              </div>
             </div>
             
             <div class="card">
-              <div class="card-icon">🔧</div>
-              <h3>Réparations et ragréages</h3>
-              <p>Remise en état de vos sols industriels. Reprofilage, comblement de fissures, réparations structurelles.</p>
-              <ul style="margin: 1rem 0; padding-left: 1.5rem;">
-                <li>Réparation fissures</li>
-                <li>Ragréage de surface</li>
-                <li>Reprofilage complet</li>
-              </ul>
-              <a href="/professionnels/contact" class="btn btn-primary">Demander un devis</a>
+              <div class="card-content">
+                <div class="card-icon">🔧</div>
+                <h3>Réparations et ragréages</h3>
+                <p>Remise en état de vos sols industriels. Reprofilage, comblement de fissures, réparations structurelles.</p>
+                <ul style="margin: 1rem 0; padding-left: 1.5rem;">
+                  <li>Réparation fissures</li>
+                  <li>Ragréage de surface</li>
+                  <li>Reprofilage complet</li>
+                </ul>
+              </div>
+              <div class="card-actions">
+                <a href="/professionnels/contact" class="btn btn-primary" style="width: 100%;">Demander un devis</a>
+              </div>
             </div>
             
             <div class="card">
-              <div class="card-icon">🚗</div>
-              <h3>Marquages au sol industriels</h3>
-              <p>Signalisation professionnelle pour parkings, entrepôts, zones de sécurité. Lignes, pictogrammes, zones délimitées.</p>
-              <ul style="margin: 1rem 0; padding-left: 1.5rem;">
-                <li>Marquage parking</li>
-                <li>Zones de sécurité</li>
-                <li>Pictogrammes normatifs</li>
-              </ul>
-              <a href="/professionnels/contact" class="btn btn-primary">Demander un devis</a>
+              <div class="card-content">
+                <div class="card-icon">🚗</div>
+                <h3>Marquages au sol industriels</h3>
+                <p>Signalisation professionnelle pour parkings, entrepôts, zones de sécurité. Lignes, pictogrammes, zones délimitées.</p>
+                <ul style="margin: 1rem 0; padding-left: 1.5rem;">
+                  <li>Marquage parking</li>
+                  <li>Zones de sécurité</li>
+                  <li>Pictogrammes normatifs</li>
+                </ul>
+              </div>
+              <div class="card-actions">
+                <a href="/professionnels/contact" class="btn btn-primary" style="width: 100%;">Demander un devis</a>
+              </div>
             </div>
             
             <div class="card">
-              <div class="card-icon">🧼</div>
-              <h3>Solutions hygiéniques</h3>
-              <p>Revêtements certifiés pour l'agroalimentaire et la pharmacie. Conformité HACCP, surfaces lisses et imperméables.</p>
-              <ul style="margin: 1rem 0; padding-left: 1.5rem;">
-                <li>Certification HACCP</li>
-                <li>Surface lisse et étanche</li>
-                <li>Nettoyage facilité</li>
-              </ul>
-              <a href="/professionnels/contact" class="btn btn-primary">Demander un devis</a>
+              <div class="card-content">
+                <div class="card-icon">🧼</div>
+                <h3>Solutions hygiéniques</h3>
+                <p>Revêtements certifiés pour l'agroalimentaire et la pharmacie. Conformité HACCP, surfaces lisses et imperméables.</p>
+                <ul style="margin: 1rem 0; padding-left: 1.5rem;">
+                  <li>Certification HACCP</li>
+                  <li>Surface lisse et étanche</li>
+                  <li>Nettoyage facilité</li>
+                </ul>
+              </div>
+              <div class="card-actions">
+                <a href="/professionnels/contact" class="btn btn-primary" style="width: 100%;">Demander un devis</a>
+              </div>
             </div>
             
             <div class="card">
-              <div class="card-icon">🛡️</div>
-              <h3>Traitement anti-poussières / anti-acides</h3>
-              <p>Protection spécialisée contre la poussière et les attaques chimiques. Durcisseur de surface et traitement de protection.</p>
-              <ul style="margin: 1rem 0; padding-left: 1.5rem;">
-                <li>Élimination poussières</li>
-                <li>Protection acides</li>
-                <li>Durcissement surface</li>
-              </ul>
-              <a href="/professionnels/contact" class="btn btn-primary">Demander un devis</a>
+              <div class="card-content">
+                <div class="card-icon">🛡️</div>
+                <h3>Traitement anti-poussières / anti-acides</h3>
+                <p>Protection spécialisée contre la poussière et les attaques chimiques. Durcisseur de surface et traitement de protection.</p>
+                <ul style="margin: 1rem 0; padding-left: 1.5rem;">
+                  <li>Élimination poussières</li>
+                  <li>Protection acides</li>
+                  <li>Durcissement surface</li>
+                </ul>
+              </div>
+              <div class="card-actions">
+                <a href="/professionnels/contact" class="btn btn-primary" style="width: 100%;">Demander un devis</a>
+              </div>
             </div>
           </div>
         </div>

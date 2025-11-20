@@ -522,16 +522,16 @@ header.scrolled {
 /* Cards */
 .card-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(max(300px, 33%), 1fr));
   gap: var(--spacing-lg);
   margin-top: var(--spacing-xl);
   max-width: 100%;
 }
 
 /* Force 3 colonnes maximum sur grands écrans pour meilleure symétrie */
-@media (min-width: 1200px) {
+@media (min-width: 1024px) {
   .card-grid {
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(3, 1fr) !important;
   }
 }
 
@@ -1189,11 +1189,6 @@ footer {
   /* Split page effet hover étendu */
   .split-choice:hover {
     flex: 1.1;
-  }
-  
-  /* Cards en 3 colonnes sur desktop */
-  .card-grid {
-    grid-template-columns: repeat(3, 1fr);
   }
 }
 
