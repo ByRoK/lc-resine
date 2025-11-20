@@ -141,7 +141,7 @@ app.get('/professionnels', (c) => {
             <h2>Nos domaines d'intervention</h2>
           </div>
           
-          <div class="card-grid-2col">
+          <div class="card-grid">
             <div class="card">
               <div class="card-icon"><i class="fas fa-plane"></i></div>
               <h3>Aéronautique</h3>
