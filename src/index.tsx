@@ -48,63 +48,174 @@ app.get('/', (c) => {
 // PARCOURS PROFESSIONNELS
 // ==========================================
 
-// Accueil Professionnels
+// Accueil Professionnels - Design inspiré Sika & Conica
 app.get('/professionnels', (c) => {
   return c.render(
     <>
+      {/* Hero avec grande image immersive */}
       <div class="hero">
+        <img src="/static/images/placeholders/hero-industrial.jpg" alt="Industrial Flooring" class="hero-image" />
         <div class="hero-content">
-          <h1>Des sols en résine haute performance pour environnements exigeants</h1>
-          <p>Solutions industrielles pour l'aéronautique, l'agroalimentaire, le pharmaceutique et l'industrie lourde</p>
-          <p style="margin-top: 1rem; font-weight: 600; color: var(--color-green);">📍 Intervention dans toute la France</p>
-          
-          <div class="card-grid" style="margin-top: 3rem;">
-            <div class="card">
-              <div class="card-icon">💪</div>
-              <h3>Durabilité extrême</h3>
-              <p>Résistance aux charges lourdes et trafic intensif</p>
-            </div>
-            <div class="card">
-              <div class="card-icon">🧪</div>
-              <h3>Résistance chimique & mécanique</h3>
-              <p>Protection contre les produits chimiques agressifs</p>
-            </div>
-            <div class="card">
-              <div class="card-icon">✨</div>
-              <h3>Hygiène & sécurité</h3>
-              <p>Conformité aux normes HACCP et réglementations</p>
-            </div>
+          <h1>Solutions professionnelles de revêtements en résine haute performance</h1>
+          <p>Expertise technique pour l'industrie, l'aéronautique, l'agroalimentaire et le pharmaceutique. Des sols durables qui répondent aux normes les plus exigeantes.</p>
+          <div style="display: flex; gap: 1rem; margin-top: 2rem; flex-wrap: wrap;">
+            <a href="/professionnels/contact" class="btn btn-primary btn-large">Demander un audit technique</a>
+            <a href="/professionnels/prestations" class="btn btn-white btn-large">Découvrir nos prestations</a>
           </div>
-          
-          <a href="/professionnels/contact" class="btn btn-primary btn-large mt-3">Planifier un audit technique</a>
         </div>
       </div>
       
+      {/* Section stats */}
+      <section class="stats-section">
+        <div class="container">
+          <div class="stats-grid">
+            <div class="stat-item">
+              <div class="stat-number">15+</div>
+              <div class="stat-label">Années d'expertise</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">500+</div>
+              <div class="stat-label">Projets réalisés</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">100%</div>
+              <div class="stat-label">Conformité normes</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">24h</div>
+              <div class="stat-label">Réponse garantie</div>
+            </div>
+          </div>
+        </div>
+      </section>
+      
+      {/* Section avantages */}
       <section class="section">
         <div class="container">
-          <h2 class="text-center">Secteurs d'expertise</h2>
+          <div class="section-title">
+            <div class="section-title-small">Nos Atouts</div>
+            <h2>Pourquoi choisir L&C Résine ?</h2>
+            <p>Des solutions techniques éprouvées pour les environnements industriels les plus exigeants</p>
+          </div>
+          
+          <div class="feature-boxes">
+            <div class="feature-box">
+              <div class="feature-box-icon"><i class="fas fa-hard-hat"></i></div>
+              <h3>Expertise technique</h3>
+              <p>Équipe formée aux techniques les plus avancées de pose de résine industrielle avec certification professionnelle.</p>
+            </div>
+            <div class="feature-box">
+              <div class="feature-box-icon"><i class="fas fa-shield-alt"></i></div>
+              <h3>Garanties étendues</h3>
+              <p>Garantie décennale et assurances professionnelles complètes pour votre sérénité totale.</p>
+            </div>
+            <div class="feature-box">
+              <div class="feature-box-icon"><i class="fas fa-clock"></i></div>
+              <h3>Respect des délais</h3>
+              <p>Planning rigoureux et gestion de projet professionnelle pour une livraison dans les temps.</p>
+            </div>
+            <div class="feature-box">
+              <div class="feature-box-icon"><i class="fas fa-certificate"></i></div>
+              <h3>Conformité normative</h3>
+              <p>Respect strict des normes HACCP, ATEX et réglementations sectorielles en vigueur.</p>
+            </div>
+            <div class="feature-box">
+              <div class="feature-box-icon"><i class="fas fa-tools"></i></div>
+              <h3>Matériel professionnel</h3>
+              <p>Équipements de dernière génération pour une application optimale de la résine.</p>
+            </div>
+            <div class="feature-box">
+              <div class="feature-box-icon"><i class="fas fa-headset"></i></div>
+              <h3>Suivi personnalisé</h3>
+              <p>Accompagnement dédié de A à Z avec un interlocuteur unique pour votre projet.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      
+      {/* Section image + texte */}
+      <section class="section">
+        <div class="container">
+          <div class="image-text-section">
+            <div class="image-text-image">
+              <img src="/static/images/placeholders/industrial-floor-1.jpg" alt="Industrial Flooring Application" />
+            </div>
+            <div class="image-text-content">
+              <h2>Des solutions adaptées à chaque secteur</h2>
+              <p>Nos revêtements en résine sont conçus pour répondre aux contraintes spécifiques de votre industrie.</p>
+              <ul>
+                <li><strong>Aéronautique :</strong> Résistance aux hydrocarbures et charges lourdes</li>
+                <li><strong>Agroalimentaire :</strong> Certifications HACCP, facilité de nettoyage</li>
+                <li><strong>Pharmaceutique :</strong> Salles blanches ISO 5 à ISO 8</li>
+                <li><strong>Industrie lourde :</strong> Résistance aux chocs et abrasion extrême</li>
+                <li><strong>Logistique :</strong> Sols adaptés au trafic intensif de chariots</li>
+              </ul>
+              <a href="/professionnels/prestations" class="btn btn-primary mt-3">Voir toutes nos prestations</a>
+            </div>
+          </div>
+        </div>
+      </section>
+      
+      {/* Section secteurs d'activité */}
+      <section class="section" style="background: var(--color-gray-50); padding: var(--spacing-3xl) 0;">
+        <div class="container">
+          <div class="section-title">
+            <div class="section-title-small">Secteurs d'expertise</div>
+            <h2>Nos domaines d'intervention</h2>
+          </div>
+          
           <div class="card-grid">
             <div class="card">
-              <h4>✈️ Aéronautique</h4>
-              <p>Sols techniques pour hangars et ateliers</p>
+              <div class="card-icon"><i class="fas fa-plane"></i></div>
+              <h3>Aéronautique</h3>
+              <p>Hangars, ateliers de maintenance, zones de stockage. Résistance aux hydrocarbures et aux charges lourdes.</p>
             </div>
             <div class="card">
-              <h4>🥘 Agroalimentaire</h4>
-              <p>Revêtements hygiéniques certifiés HACCP</p>
+              <div class="card-icon"><i class="fas fa-apple-alt"></i></div>
+              <h3>Agroalimentaire</h3>
+              <p>Cuisines industrielles, zones de production, chambres froides. Certifications HACCP et nettoyage facilité.</p>
             </div>
             <div class="card">
-              <h4>💊 Pharmaceutique</h4>
-              <p>Salles blanches et zones contrôlées</p>
+              <div class="card-icon"><i class="fas fa-pills"></i></div>
+              <h3>Pharmaceutique</h3>
+              <p>Salles blanches, laboratoires, zones de conditionnement. Conformité ISO 14644 et FDA.</p>
             </div>
             <div class="card">
-              <h4>🏭 Industrie lourde</h4>
-              <p>Résistance aux charges et impacts</p>
+              <div class="card-icon"><i class="fas fa-industry"></i></div>
+              <h3>Industrie lourde</h3>
+              <p>Usines, entrepôts, ateliers de production. Résistance extrême aux chocs et à l'abrasion.</p>
+            </div>
+            <div class="card">
+              <div class="card-icon"><i class="fas fa-warehouse"></i></div>
+              <h3>Logistique</h3>
+              <p>Plateformes logistiques, centres de distribution. Optimisation du trafic de chariots élévateurs.</p>
+            </div>
+            <div class="card">
+              <div class="card-icon"><i class="fas fa-car"></i></div>
+              <h3>Automobile</h3>
+              <p>Ateliers mécaniques, concessions, showrooms. Résistance aux huiles et produits chimiques.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      
+      {/* CTA Banner */}
+      <section class="section">
+        <div class="container">
+          <div class="cta-banner">
+            <div class="cta-banner-content">
+              <h2>Un projet de revêtement industriel ?</h2>
+              <p>Nos experts techniques sont à votre écoute pour étudier votre projet et vous proposer la solution la plus adaptée</p>
+              <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+                <a href="/professionnels/contact" class="btn btn-primary btn-large">Demander un devis</a>
+                <a href="tel:+33669980169" class="btn btn-white btn-large"><i class="fas fa-phone"></i> 06 69 98 01 69</a>
+              </div>
             </div>
           </div>
         </div>
       </section>
     </>,
-    { title: 'L&C Résine - Professionnels', type: 'pro' }
+    { title: 'L&C Résine - Solutions Professionnelles', type: 'pro' }
   )
 })
 
@@ -491,63 +602,173 @@ app.get('/professionnels/contact', (c) => {
 // PARCOURS PARTICULIERS
 // ==========================================
 
-// Accueil Particuliers
+// Accueil Particuliers - Design inspiré Sika & Conica
 app.get('/particuliers', (c) => {
   return c.render(
     <>
+      {/* Hero avec grande image immersive */}
       <div class="hero">
+        <img src="/static/images/placeholders/modern-home.jpg" alt="Modern Home Flooring" class="hero-image" />
         <div class="hero-content">
-          <h1>Des sols décoratifs résistants et élégants pour votre maison</h1>
-          <p>Terrasses, garages, intérieurs, escaliers... Transformez vos espaces</p>
-          <p style="margin-top: 1rem; font-weight: 600; color: var(--color-green);">📍 Intervention dans toute la France</p>
-          
-          <div class="card-grid" style="margin-top: 3rem;">
-            <div class="card">
-              <div class="card-icon">🎨</div>
-              <h3>Esthétique</h3>
-              <p>Large choix de couleurs et d'effets décoratifs</p>
-            </div>
-            <div class="card">
-              <div class="card-icon">🧹</div>
-              <h3>Facile à nettoyer</h3>
-              <p>Entretien simplifié au quotidien</p>
-            </div>
-            <div class="card">
-              <div class="card-icon">⏳</div>
-              <h3>Durable</h3>
-              <p>Résistance dans le temps garantie</p>
-            </div>
+          <h1>Transformez votre maison avec des sols en résine élégants et durables</h1>
+          <p>Intérieurs, terrasses, garages, escaliers... Découvrez des revêtements esthétiques et faciles d'entretien pour tous vos espaces de vie.</p>
+          <div style="display: flex; gap: 1rem; margin-top: 2rem; flex-wrap: wrap;">
+            <a href="/particuliers/contact" class="btn btn-primary btn-large">Demander un devis gratuit</a>
+            <a href="/particuliers/revetements" class="btn btn-white btn-large">Découvrir nos revêtements</a>
           </div>
-          
-          <a href="/particuliers/contact" class="btn btn-primary btn-large mt-3">Demander un devis gratuit</a>
         </div>
       </div>
       
+      {/* Section avantages */}
       <section class="section">
         <div class="container">
-          <h2 class="text-center">Applications</h2>
+          <div class="section-title">
+            <div class="section-title-small">Nos Avantages</div>
+            <h2>Pourquoi choisir la résine pour votre maison ?</h2>
+            <p>Un revêtement moderne qui allie esthétique, praticité et durabilité</p>
+          </div>
+          
+          <div class="feature-boxes">
+            <div class="feature-box">
+              <div class="feature-box-icon"><i class="fas fa-palette"></i></div>
+              <h3>Design personnalisé</h3>
+              <p>Large choix de couleurs, textures et effets décoratifs. Effet béton ciré, lissé, marbré ou pailleté selon vos envies.</p>
+            </div>
+            <div class="feature-box">
+              <div class="feature-box-icon"><i class="fas fa-broom"></i></div>
+              <h3>Entretien facile</h3>
+              <p>Surface lisse et sans joints, nettoyage simplifié. Un coup de serpillière suffit pour un sol impeccable au quotidien.</p>
+            </div>
+            <div class="feature-box">
+              <div class="feature-box-icon"><i class="fas fa-shield-alt"></i></div>
+              <h3>Ultra-résistant</h3>
+              <p>Résistance aux chocs, à l'usure et aux taches. Un revêtement qui garde son éclat pendant des années.</p>
+            </div>
+            <div class="feature-box">
+              <div class="feature-box-icon"><i class="fas fa-droplet"></i></div>
+              <h3>Étanche et hygiénique</h3>
+              <p>Revêtement sans joints, imperméable et anti-poussière. Idéal pour cuisines, salles de bain et garages.</p>
+            </div>
+            <div class="feature-box">
+              <div class="feature-box-icon"><i class="fas fa-clock"></i></div>
+              <h3>Pose rapide</h3>
+              <p>Intervention en quelques jours seulement. Séchage rapide pour une remise en service express de votre espace.</p>
+            </div>
+            <div class="feature-box">
+              <div class="feature-box-icon"><i class="fas fa-euro-sign"></i></div>
+              <h3>Excellent rapport qualité-prix</h3>
+              <p>Durabilité exceptionnelle et coût d'entretien minimal. Un investissement rentable sur le long terme.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      
+      {/* Section image + texte */}
+      <section class="section">
+        <div class="container">
+          <div class="image-text-section reverse">
+            <div class="image-text-image">
+              <img src="/static/images/placeholders/modern-interior.jpg" alt="Modern Interior" />
+            </div>
+            <div class="image-text-content">
+              <h2>Des espaces sublimés par la résine</h2>
+              <p>Nos revêtements s'adaptent à tous les styles et toutes les pièces de votre maison.</p>
+              <ul>
+                <li><strong>Intérieurs :</strong> Salon, cuisine, salle de bain - effet béton ciré moderne</li>
+                <li><strong>Terrasses :</strong> Moquette de pierre drainante et antidérapante</li>
+                <li><strong>Garages :</strong> Sol résistant aux traces de pneus et aux hydrocarbures</li>
+                <li><strong>Escaliers :</strong> Rénovation complète avec finition antidérapante</li>
+                <li><strong>Sous-sols :</strong> Protection contre l'humidité et finition esthétique</li>
+              </ul>
+              <a href="/particuliers/revetements" class="btn btn-primary mt-3">Voir tous nos revêtements</a>
+            </div>
+          </div>
+        </div>
+      </section>
+      
+      {/* Section applications */}
+      <section class="section" style="background: var(--color-gray-50); padding: var(--spacing-3xl) 0;">
+        <div class="container">
+          <div class="section-title">
+            <div class="section-title-small">Applications</div>
+            <h2>La résine s'adapte à tous vos espaces</h2>
+          </div>
+          
           <div class="card-grid">
             <div class="card">
-              <h4>🏡 Intérieurs</h4>
-              <p>Sols décoratifs pour salon, cuisine, salle de bain</p>
+              <div class="card-icon"><i class="fas fa-couch"></i></div>
+              <h3>Intérieurs</h3>
+              <p>Sols décoratifs pour salon, cuisine, salle de bain. Effet béton ciré, lissé ou quartz. Surface sans joints, facile à nettoyer.</p>
             </div>
             <div class="card">
-              <h4>🌳 Extérieurs</h4>
-              <p>Terrasses, plages de piscine, allées</p>
+              <div class="card-icon"><i class="fas fa-sun"></i></div>
+              <h3>Terrasses & Extérieurs</h3>
+              <p>Moquette de pierre drainante, résine antidérapante pour plages de piscine. Résistance aux UV et aux intempéries.</p>
             </div>
             <div class="card">
-              <h4>🚗 Garages</h4>
-              <p>Revêtements résistants et faciles à entretenir</p>
+              <div class="card-icon"><i class="fas fa-car"></i></div>
+              <h3>Garages</h3>
+              <p>Revêtement résistant aux pneus chauds, hydrocarbures et impacts. Finition brillante ou mate selon vos préférences.</p>
             </div>
             <div class="card">
-              <h4>🪜 Escaliers</h4>
-              <p>Rénovation et habillage d'escaliers</p>
+              <div class="card-icon"><i class="fas fa-stairs"></i></div>
+              <h3>Escaliers</h3>
+              <p>Rénovation et habillage d'escaliers béton, carrelage ou bois. Options antidérapantes pour une sécurité optimale.</p>
+            </div>
+            <div class="card">
+              <div class="card-icon"><i class="fas fa-warehouse"></i></div>
+              <h3>Sous-sols & Caves</h3>
+              <p>Protection contre l'humidité, finition esthétique. Transformation de vos espaces de stockage en pièces agréables.</p>
+            </div>
+            <div class="card">
+              <div class="card-icon"><i class="fas fa-store"></i></div>
+              <h3>Commerces</h3>
+              <p>Boutiques, restaurants, showrooms. Sol design et résistant au passage. Large choix de finitions décoratives.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      
+      {/* Section moquette de pierre */}
+      <section class="section">
+        <div class="container">
+          <div class="image-text-section">
+            <div class="image-text-image">
+              <img src="/static/images/placeholders/industrial-floor-2.jpg" alt="Stone Carpet" />
+            </div>
+            <div class="image-text-content">
+              <h2>La moquette de pierre : le must pour l'extérieur</h2>
+              <p>Solution idéale pour vos terrasses, allées et plages de piscine.</p>
+              <ul>
+                <li><strong>Drainante :</strong> Évacuation rapide de l'eau, pas de flaques</li>
+                <li><strong>Antidérapante :</strong> Sécurité maximale même pieds nus</li>
+                <li><strong>Esthétique naturelle :</strong> Choix de granulats de marbre colorés</li>
+                <li><strong>Confortable :</strong> Surface agréable sous les pieds</li>
+                <li><strong>Durable :</strong> Résistance aux UV et au gel</li>
+              </ul>
+              <a href="/particuliers/moquette-pierre" class="btn btn-primary mt-3">Découvrir la moquette de pierre</a>
+            </div>
+          </div>
+        </div>
+      </section>
+      
+      {/* CTA Banner */}
+      <section class="section">
+        <div class="container">
+          <div class="cta-banner">
+            <div class="cta-banner-content">
+              <h2>Un projet de rénovation de sol ?</h2>
+              <p>Obtenez un devis gratuit et personnalisé en 24h. Nos experts vous conseillent sur la meilleure solution pour votre maison.</p>
+              <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+                <a href="/particuliers/contact" class="btn btn-primary btn-large">Demander un devis gratuit</a>
+                <a href="tel:+33669980169" class="btn btn-white btn-large"><i class="fas fa-phone"></i> 06 69 98 01 69</a>
+              </div>
             </div>
           </div>
         </div>
       </section>
     </>,
-    { title: 'L&C Résine - Particuliers', type: 'particulier' }
+    { title: 'L&C Résine - Revêtements pour Particuliers', type: 'particulier' }
   )
 })
 

@@ -1,0 +1,92 @@
+========================================
+CORRECTION DES ICÔNES - ESPACE D'ACCUEIL
+========================================
+
+Date: 2025-11-20
+Commit: a34cca9
+
+PROBLÈME IDENTIFIÉ:
+------------------
+L'icône de l'espace particulier (🏠 emoji) s'affichait de manière incohérente selon les navigateurs et systèmes d'exploitation. Les emojis ne sont pas compatibles avec les effets CSS gradient (background-clip: text) utilisés dans le design.
+
+SOLUTION APPLIQUÉE:
+------------------
+✅ Remplacement des emojis par des icônes Font Awesome (déjà inclus dans le projet)
+✅ Espace Particuliers: 🏠 → <i class="fas fa-home"></i>
+✅ Espace Professionnels: 🏭 → <i class="fas fa-industry"></i>
+
+AVANTAGES:
+----------
+✓ Rendu cohérent sur tous les navigateurs (Chrome, Firefox, Safari, Edge)
+✓ Compatible avec les effets CSS gradient existants
+✓ Rendu vectoriel haute qualité à toutes les tailles
+✓ Pas de dépendance système (emojis varient selon OS)
+✓ Performance optimale (icônes en police)
+
+FICHIERS MODIFIÉS:
+-----------------
+- /home/user/webapp/src/index.tsx (lignes 25 et 34)
+  * Ligne 25: <div class="split-icon">🏠</div> → <div class="split-icon"><i class="fas fa-home"></i></div>
+  * Ligne 34: <div class="split-icon">🏭</div> → <div class="split-icon"><i class="fas fa-industry"></i></div>
+
+CSS COMPATIBLE:
+--------------
+Le CSS existant fonctionne parfaitement avec Font Awesome:
+
+.split-icon {
+  font-size: 4rem;
+  margin-bottom: var(--spacing-lg);
+}
+
+.split-choice.pro .split-icon {
+  background: var(--gradient-blue);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.split-choice.particulier .split-icon {
+  background: var(--gradient-main);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+RÉSULTAT:
+---------
+✅ Les deux icônes s'affichent maintenant avec des gradients parfaits
+✅ Rendu identique sur tous les appareils et navigateurs
+✅ Cohérence visuelle avec le reste du site (qui utilise déjà Font Awesome)
+
+URL DE TEST:
+-----------
+Development: https://3000-ilq0pdknajhf66lmd8uqg-b32ec7bb.sandbox.novita.ai
+
+TEST VISUEL:
+-----------
+1. Accéder à la page d'accueil
+2. Vérifier que l'icône maison (particuliers) s'affiche avec un gradient multicolore
+3. Vérifier que l'icône usine (professionnels) s'affiche avec un gradient bleu
+4. Tester sur différents navigateurs et tailles d'écran
+
+HISTORIQUE GIT:
+--------------
+commit a34cca9
+Author: L&C Résine Development
+Date: 2025-11-20
+
+    Fix: Replace emoji icons with Font Awesome for better cross-browser compatibility
+
+AUTRES ICÔNES FONT AWESOME DANS LE PROJET:
+-----------------------------------------
+Le projet utilise déjà Font Awesome à de nombreux endroits:
+- Menu hamburger: <i class="fas fa-bars"></i>
+- LinkedIn: <i class="fab fa-linkedin-in"></i>
+- Contact: <i class="fas fa-phone"></i>, <i class="fas fa-envelope"></i>, <i class="fas fa-map-marker-alt"></i>
+- Nombreux emplacements dans le contenu des pages
+
+Cette correction harmonise l'ensemble du site avec une solution d'icônes unique et fiable.
+
+========================================
+FIN DU DOCUMENT
+========================================

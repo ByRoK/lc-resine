@@ -4,46 +4,65 @@
    ========================================== */
 
 :root {
-  /* Palette de couleurs L&C Résine */
+  /* Palette de couleurs L&C Résine - Inspiré Sika & Conica */
   --color-navy: #1a2847;
+  --color-navy-dark: #0f1828;
   --color-blue: #2563eb;
   --color-cyan: #06b6d4;
   --color-green: #10b981;
   --color-violet: #8b5cf6;
   --color-pink: #ec4899;
   
+  /* Couleur accent professionnelle (rouge Sika-inspired) */
+  --color-accent: #d32f2f;
+  --color-accent-hover: #b71c1c;
+  --color-accent-light: #ff5252;
+  
   /* Dégradés principaux */
   --gradient-main: linear-gradient(135deg, #2563eb 0%, #06b6d4 25%, #10b981 50%, #8b5cf6 75%, #ec4899 100%);
   --gradient-blue: linear-gradient(135deg, #1a2847 0%, #2563eb 100%);
-  --gradient-overlay: linear-gradient(135deg, rgba(37, 99, 235, 0.9) 0%, rgba(6, 182, 212, 0.9) 50%, rgba(139, 92, 246, 0.9) 100%);
+  --gradient-overlay: linear-gradient(135deg, rgba(26, 40, 71, 0.95) 0%, rgba(37, 99, 235, 0.85) 100%);
+  --gradient-hero-overlay: linear-gradient(to right, rgba(26, 40, 71, 0.9) 0%, rgba(26, 40, 71, 0.7) 100%);
   
   /* Couleurs neutres */
   --color-white: #ffffff;
-  --color-gray-50: #f9fafb;
-  --color-gray-100: #f3f4f6;
-  --color-gray-200: #e5e7eb;
-  --color-gray-300: #d1d5db;
-  --color-gray-600: #4b5563;
-  --color-gray-800: #1f2937;
-  --color-gray-900: #111827;
+  --color-gray-50: #f8f9fa;
+  --color-gray-100: #f1f3f5;
+  --color-gray-200: #e9ecef;
+  --color-gray-300: #dee2e6;
+  --color-gray-400: #ced4da;
+  --color-gray-500: #adb5bd;
+  --color-gray-600: #6c757d;
+  --color-gray-700: #495057;
+  --color-gray-800: #343a40;
+  --color-gray-900: #212529;
   
-  /* Espacements */
+  /* Espacements - Plus généreux comme Sika/Conica */
   --spacing-xs: 0.5rem;
   --spacing-sm: 1rem;
   --spacing-md: 1.5rem;
-  --spacing-lg: 2rem;
-  --spacing-xl: 3rem;
-  --spacing-2xl: 4rem;
+  --spacing-lg: 2.5rem;
+  --spacing-xl: 4rem;
+  --spacing-2xl: 6rem;
+  --spacing-3xl: 8rem;
   
-  /* Typographie */
-  --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  /* Typographie - Style professionnel */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --font-weight-extrabold: 800;
   
-  /* Bordures et ombres */
-  --border-radius: 0.75rem;
-  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
-  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1);
-  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1);
-  --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.1);
+  /* Bordures et ombres - Plus subtiles */
+  --border-radius: 0.5rem;
+  --border-radius-sm: 0.25rem;
+  --border-radius-lg: 1rem;
+  --shadow-sm: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  --shadow-2xl: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
 }
 
 /* Reset et base */
@@ -59,28 +78,46 @@ html {
 
 body {
   font-family: var(--font-sans);
-  line-height: 1.6;
-  color: var(--color-gray-800);
+  line-height: 1.7;
+  color: var(--color-gray-700);
   background-color: var(--color-white);
   overflow-x: hidden;
+  font-size: 16px;
+  font-weight: var(--font-weight-normal);
 }
 
-/* Typographie */
+/* Typographie - Style professionnel Sika/Conica */
 h1, h2, h3, h4, h5, h6 {
-  font-weight: 700;
-  line-height: 1.2;
+  font-weight: var(--font-weight-bold);
+  line-height: 1.3;
   color: var(--color-navy);
   margin-bottom: var(--spacing-md);
+  letter-spacing: -0.02em;
 }
 
-h1 { font-size: 2.5rem; }
-h2 { font-size: 2rem; }
-h3 { font-size: 1.5rem; }
-h4 { font-size: 1.25rem; }
+h1 { 
+  font-size: 3rem; 
+  font-weight: var(--font-weight-extrabold);
+  letter-spacing: -0.03em;
+}
+h2 { 
+  font-size: 2.25rem; 
+  font-weight: var(--font-weight-bold);
+}
+h3 { 
+  font-size: 1.75rem; 
+  font-weight: var(--font-weight-semibold);
+}
+h4 { 
+  font-size: 1.375rem; 
+  font-weight: var(--font-weight-semibold);
+}
 
 p {
-  margin-bottom: var(--spacing-sm);
+  margin-bottom: var(--spacing-md);
   color: var(--color-gray-600);
+  line-height: 1.8;
+  font-size: 1.0625rem;
 }
 
 a {
@@ -177,15 +214,16 @@ header.scrolled {
   padding: var(--spacing-2xl) 0;
 }
 
-/* Hero section */
+/* Hero section - Style Sika avec grandes images immersives */
 .hero {
-  min-height: 100vh;
+  min-height: 85vh;
   display: flex;
   align-items: center;
   justify-content: center;
   position: relative;
   overflow: hidden;
   padding-top: 80px;
+  background-color: var(--color-gray-900);
 }
 
 .hero::before {
@@ -195,73 +233,170 @@ header.scrolled {
   left: 0;
   right: 0;
   bottom: 0;
-  background: var(--gradient-overlay);
-  opacity: 0.1;
+  background: var(--gradient-hero-overlay);
+  z-index: 1;
+}
+
+/* Hero avec image de fond */
+.hero-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
   z-index: 0;
 }
 
 .hero-content {
   position: relative;
-  z-index: 1;
-  text-align: center;
-  max-width: 900px;
+  z-index: 2;
+  text-align: left;
+  max-width: 1200px;
   margin: 0 auto;
-  padding: var(--spacing-xl);
+  padding: var(--spacing-2xl) var(--spacing-lg);
+  color: var(--color-white);
 }
 
-.hero h1 {
+.hero-content h1 {
+  font-size: 3.5rem;
+  margin-bottom: var(--spacing-lg);
+  color: var(--color-white);
+  animation: fadeInUp 0.8s ease;
+  line-height: 1.2;
+  max-width: 800px;
+}
+
+.hero-content p {
+  font-size: 1.375rem;
+  margin-bottom: var(--spacing-xl);
+  color: rgba(255, 255, 255, 0.95);
+  animation: fadeInUp 0.8s ease 0.2s backwards;
+  line-height: 1.7;
+  max-width: 700px;
+}
+
+.hero-content .btn {
+  animation: fadeInUp 0.8s ease 0.4s backwards;
+}
+
+/* Hero full-width banner style */
+.hero-banner {
+  width: 100%;
+  height: 500px;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-banner img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+}
+
+.hero-banner::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: var(--gradient-hero-overlay);
+  z-index: 1;
+}
+
+.hero-banner-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  color: var(--color-white);
+  padding: var(--spacing-xl);
+  max-width: 900px;
+}
+
+.hero-banner-content h1 {
+  color: var(--color-white);
   font-size: 3rem;
   margin-bottom: var(--spacing-md);
-  animation: fadeInUp 0.8s ease;
 }
 
-.hero p {
-  font-size: 1.25rem;
-  margin-bottom: var(--spacing-xl);
-  color: var(--color-gray-600);
-  animation: fadeInUp 0.8s ease 0.2s backwards;
-}
-
-/* Boutons */
+/* Boutons - Style Sika professionnel */
 .btn {
-  display: inline-block;
-  padding: var(--spacing-sm) var(--spacing-lg);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 1rem 2rem;
   border-radius: var(--border-radius);
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   text-align: center;
   cursor: pointer;
-  transition: all 0.3s ease;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
   border: 2px solid transparent;
-  font-size: 1rem;
+  font-size: 1.0625rem;
+  letter-spacing: 0.01em;
+  text-transform: none;
+  white-space: nowrap;
 }
 
 .btn-primary {
-  background: var(--gradient-main);
+  background: var(--color-accent);
   color: var(--color-white);
   box-shadow: var(--shadow-md);
+  border-color: var(--color-accent);
 }
 
 .btn-primary:hover {
-  transform: translateY(-3px);
-  box-shadow: var(--shadow-xl);
+  background: var(--color-accent-hover);
+  border-color: var(--color-accent-hover);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-lg);
+}
+
+.btn-primary:active {
+  transform: translateY(0);
+  box-shadow: var(--shadow-sm);
 }
 
 .btn-secondary {
-  background: var(--color-white);
+  background: transparent;
   color: var(--color-navy);
   border-color: var(--color-navy);
+  box-shadow: none;
 }
 
 .btn-secondary:hover {
   background: var(--color-navy);
   color: var(--color-white);
-  transform: translateY(-3px);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+/* Bouton blanc pour hero sur fond sombre */
+.btn-white {
+  background: var(--color-white);
+  color: var(--color-navy);
+  border-color: var(--color-white);
+  box-shadow: var(--shadow-lg);
+}
+
+.btn-white:hover {
+  background: var(--color-gray-50);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-xl);
 }
 
 .btn-large {
-  padding: var(--spacing-md) var(--spacing-xl);
+  padding: 1.25rem 3rem;
   font-size: 1.125rem;
-  min-width: 250px;
+  font-weight: var(--font-weight-bold);
 }
 
 /* Split page (page d'accueil) */
@@ -666,6 +801,30 @@ footer {
   }
 }
 
+/* Responsive pour nouveaux composants */
+@media (max-width: 1023px) {
+  .image-text-section {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-xl);
+  }
+  
+  .image-text-section.reverse {
+    direction: ltr;
+  }
+  
+  .image-text-image {
+    height: 400px;
+  }
+  
+  .feature-boxes {
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  }
+  
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
 /* Tablet Portrait & Mobile (max 767px) */
 @media (max-width: 767px) {
   /* Typographie mobile */
@@ -715,16 +874,74 @@ footer {
     padding-top: 70px;
   }
   
-  .hero h1 {
+  .hero-content h1 {
     font-size: 1.75rem;
   }
   
-  .hero p {
+  .hero-content p {
     font-size: 1rem;
   }
   
   .hero-content {
     padding: var(--spacing-md);
+  }
+  
+  .hero-banner {
+    height: 350px;
+  }
+  
+  .hero-banner-content h1 {
+    font-size: 1.75rem;
+  }
+  
+  .image-text-section {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-lg);
+  }
+  
+  .image-text-image {
+    height: 300px;
+  }
+  
+  .image-text-content h2 {
+    font-size: 1.75rem;
+  }
+  
+  .feature-boxes {
+    grid-template-columns: 1fr;
+  }
+  
+  .feature-box {
+    padding: var(--spacing-lg);
+  }
+  
+  .stats-grid {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-md);
+  }
+  
+  .stat-number {
+    font-size: 2.5rem;
+  }
+  
+  .section-title h2 {
+    font-size: 1.75rem;
+  }
+  
+  .section-title p {
+    font-size: 1.0625rem;
+  }
+  
+  .cta-banner {
+    padding: var(--spacing-lg);
+  }
+  
+  .cta-banner h2 {
+    font-size: 1.75rem;
+  }
+  
+  .cta-banner p {
+    font-size: 1.0625rem;
   }
   
   /* Boutons mobile */
@@ -1120,3 +1337,353 @@ footer {
 
 .w-100 { width: 100%; }
 .h-100 { height: 100%; }
+
+/* ==========================================
+   NOUVEAUX COMPOSANTS PROFESSIONNELS
+   Style inspiré Sika & Conica
+   ========================================== */
+
+/* Section avec image et texte côte à côte */
+.image-text-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--spacing-2xl);
+  align-items: center;
+  margin: var(--spacing-2xl) 0;
+}
+
+.image-text-section.reverse {
+  direction: rtl;
+}
+
+.image-text-section.reverse > * {
+  direction: ltr;
+}
+
+.image-text-content {
+  padding: var(--spacing-xl);
+}
+
+.image-text-content h2 {
+  font-size: 2.5rem;
+  margin-bottom: var(--spacing-lg);
+  color: var(--color-navy);
+}
+
+.image-text-content p {
+  font-size: 1.125rem;
+  color: var(--color-gray-600);
+  margin-bottom: var(--spacing-md);
+  line-height: 1.8;
+}
+
+.image-text-content ul {
+  list-style: none;
+  padding: 0;
+  margin: var(--spacing-lg) 0;
+}
+
+.image-text-content ul li {
+  padding: var(--spacing-sm) 0;
+  padding-left: var(--spacing-lg);
+  position: relative;
+  color: var(--color-gray-700);
+  font-size: 1.0625rem;
+}
+
+.image-text-content ul li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: var(--color-accent);
+  font-weight: var(--font-weight-bold);
+  font-size: 1.25rem;
+}
+
+.image-text-image {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--border-radius-lg);
+  box-shadow: var(--shadow-xl);
+  height: 500px;
+}
+
+.image-text-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.image-text-section:hover .image-text-image img {
+  transform: scale(1.05);
+}
+
+/* Section full-width avec background image */
+.section-with-bg {
+  position: relative;
+  padding: var(--spacing-3xl) 0;
+  background-color: var(--color-gray-900);
+  overflow: hidden;
+}
+
+.section-with-bg-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.3;
+  z-index: 0;
+}
+
+.section-with-bg::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: var(--gradient-overlay);
+  z-index: 1;
+}
+
+.section-with-bg .container {
+  position: relative;
+  z-index: 2;
+  color: var(--color-white);
+}
+
+.section-with-bg h2 {
+  color: var(--color-white);
+  text-align: center;
+  font-size: 2.75rem;
+  margin-bottom: var(--spacing-xl);
+}
+
+/* Stats section - Style Conica */
+.stats-section {
+  background: var(--color-gray-50);
+  padding: var(--spacing-2xl) 0;
+  border-top: 1px solid var(--color-gray-200);
+  border-bottom: 1px solid var(--color-gray-200);
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: var(--spacing-xl);
+  text-align: center;
+}
+
+.stat-item {
+  padding: var(--spacing-lg);
+}
+
+.stat-number {
+  font-size: 3.5rem;
+  font-weight: var(--font-weight-extrabold);
+  color: var(--color-accent);
+  line-height: 1;
+  margin-bottom: var(--spacing-sm);
+  background: var(--gradient-main);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.stat-label {
+  font-size: 1.125rem;
+  color: var(--color-gray-700);
+  font-weight: var(--font-weight-medium);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* Feature boxes - Style Sika */
+.feature-boxes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: var(--spacing-lg);
+  margin-top: var(--spacing-xl);
+}
+
+.feature-box {
+  background: var(--color-white);
+  border: 1px solid var(--color-gray-200);
+  border-radius: var(--border-radius);
+  padding: var(--spacing-xl);
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.feature-box::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 4px;
+  height: 0;
+  background: var(--color-accent);
+  transition: height 0.3s ease;
+}
+
+.feature-box:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-xl);
+  border-color: var(--color-accent);
+}
+
+.feature-box:hover::before {
+  height: 100%;
+}
+
+.feature-box-icon {
+  width: 70px;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, var(--color-accent) 0%, var(--color-accent-light) 100%);
+  border-radius: var(--border-radius);
+  color: var(--color-white);
+  font-size: 2rem;
+  margin-bottom: var(--spacing-lg);
+  transition: transform 0.3s ease;
+}
+
+.feature-box:hover .feature-box-icon {
+  transform: scale(1.1) rotate(5deg);
+}
+
+.feature-box h3 {
+  font-size: 1.5rem;
+  margin-bottom: var(--spacing-md);
+  color: var(--color-navy);
+}
+
+.feature-box p {
+  color: var(--color-gray-600);
+  line-height: 1.7;
+}
+
+/* Section title - Style professionnel */
+.section-title {
+  text-align: center;
+  margin-bottom: var(--spacing-2xl);
+}
+
+.section-title-small {
+  font-size: 0.875rem;
+  font-weight: var(--font-weight-bold);
+  color: var(--color-accent);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: var(--spacing-sm);
+}
+
+.section-title h2 {
+  font-size: 2.75rem;
+  color: var(--color-navy);
+  margin-bottom: var(--spacing-md);
+}
+
+.section-title p {
+  font-size: 1.25rem;
+  color: var(--color-gray-600);
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* CTA Banner - Style Sika */
+.cta-banner {
+  background: linear-gradient(135deg, var(--color-navy) 0%, var(--color-navy-dark) 100%);
+  padding: var(--spacing-2xl);
+  border-radius: var(--border-radius-lg);
+  text-align: center;
+  color: var(--color-white);
+  margin: var(--spacing-2xl) 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.cta-banner::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  right: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
+  animation: rotate 20s linear infinite;
+}
+
+@keyframes rotate {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.cta-banner-content {
+  position: relative;
+  z-index: 1;
+}
+
+.cta-banner h2 {
+  color: var(--color-white);
+  font-size: 2.5rem;
+  margin-bottom: var(--spacing-md);
+}
+
+.cta-banner p {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 1.25rem;
+  margin-bottom: var(--spacing-xl);
+}
+
+/* Breadcrumb - Style professionnel */
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-md) 0;
+  font-size: 0.9375rem;
+  color: var(--color-gray-600);
+}
+
+.breadcrumb a {
+  color: var(--color-gray-600);
+  transition: color 0.3s ease;
+}
+
+.breadcrumb a:hover {
+  color: var(--color-accent);
+}
+
+.breadcrumb-separator {
+  color: var(--color-gray-400);
+}
+
+/* Logo grid pour partenaires/certifications */
+.logo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: var(--spacing-lg);
+  align-items: center;
+  justify-items: center;
+  padding: var(--spacing-xl) 0;
+}
+
+.logo-grid img {
+  max-width: 150px;
+  height: auto;
+  opacity: 0.7;
+  transition: opacity 0.3s ease;
+  filter: grayscale(100%);
+}
+
+.logo-grid img:hover {
+  opacity: 1;
+  filter: grayscale(0%);
+}
