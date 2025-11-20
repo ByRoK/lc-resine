@@ -26,7 +26,7 @@ app.get('/', (c) => {
               <div class="split-icon"><i class="fas fa-home"></i></div>
               <h2>Espace Particuliers</h2>
               <p style="font-size: 1.125rem;">Des sols décoratifs et résistants pour votre maison</p>
-              <div class="btn btn-primary btn-large mt-3">Accéder</div>
+              <div class="btn btn-primary-transparent btn-large mt-3">Accéder</div>
             </div>
           </a>
           
