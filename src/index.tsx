@@ -22,7 +22,7 @@ app.get('/', (c) => {
         <div class="split-choices">
           <a href="/particuliers" class="split-choice particulier">
             <div class="split-content">
-              <div class="split-icon">🏠</div>
+              <div class="split-icon"><i class="fas fa-home"></i></div>
               <h2>Espace Particuliers</h2>
               <p style="font-size: 1.125rem;">Des sols décoratifs et résistants pour votre maison</p>
               <div class="btn btn-primary btn-large mt-3">Accéder</div>
@@ -31,7 +31,7 @@ app.get('/', (c) => {
           
           <a href="/professionnels" class="split-choice pro">
             <div class="split-content">
-              <div class="split-icon">🏭</div>
+              <div class="split-icon"><i class="fas fa-industry"></i></div>
               <h2>Espace Professionnels</h2>
               <p style="font-size: 1.125rem;">Solutions haute performance pour l'industrie</p>
               <div class="btn btn-secondary btn-large mt-3">Accéder</div>
