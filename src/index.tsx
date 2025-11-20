@@ -199,7 +199,7 @@ app.get('/professionnels', (c) => {
 app.get('/professionnels/prestations', (c) => {
   return c.render(
     <>
-      <div class="hero" style="min-height: 40vh;">
+      <div class="hero hero-small">
         <div class="hero-content">
           <h1>Prestations Industrielles</h1>
           <p>Solutions techniques adaptées à chaque environnement professionnel</p>
@@ -316,7 +316,7 @@ app.get('/professionnels/prestations', (c) => {
 app.get('/professionnels/realisations', (c) => {
   return c.render(
     <>
-      <div class="hero" style="min-height: 40vh;">
+      <div class="hero hero-small">
         <div class="hero-content">
           <h1>Réalisations Professionnelles</h1>
           <p>Portfolio technique de nos projets industriels</p>
@@ -425,7 +425,7 @@ app.get('/professionnels/realisations', (c) => {
 app.get('/professionnels/process', (c) => {
   return c.render(
     <>
-      <div class="hero" style="min-height: 40vh;">
+      <div class="hero hero-small">
         <div class="hero-content">
           <h1>Process & Normes</h1>
           <p>Notre méthodologie professionnelle et respect des normes</p>
@@ -500,7 +500,7 @@ app.get('/professionnels/process', (c) => {
 app.get('/professionnels/contact', (c) => {
   return c.render(
     <>
-      <div class="hero" style="min-height: 40vh;">
+      <div class="hero hero-small">
         <div class="hero-content">
           <h1>Contact Professionnels</h1>
           <p>Planifiez une visite technique ou demandez un devis</p>
@@ -752,7 +752,7 @@ app.get('/particuliers', (c) => {
 app.get('/particuliers/revetements', (c) => {
   return c.render(
     <>
-      <div class="hero" style="min-height: 40vh;">
+      <div class="hero hero-small">
         <div class="hero-content">
           <h1>Revêtements Décoratifs</h1>
           <p>Un large choix de solutions pour embellir votre maison</p>
@@ -845,7 +845,7 @@ app.get('/particuliers/revetements', (c) => {
 app.get('/particuliers/moquette-pierre', (c) => {
   return c.render(
     <>
-      <div class="hero" style="min-height: 40vh;">
+      <div class="hero hero-small">
         <div class="hero-content">
           <h1>Moquette de Pierre</h1>
           <p>Le revêtement drainant et décoratif pour vos extérieurs</p>
@@ -933,7 +933,7 @@ app.get('/particuliers/moquette-pierre', (c) => {
 app.get('/particuliers/realisations', (c) => {
   return c.render(
     <>
-      <div class="hero" style="min-height: 40vh;">
+      <div class="hero hero-small">
         <div class="hero-content">
           <h1>Réalisations Particuliers</h1>
           <p>Découvrez nos projets pour les particuliers</p>
@@ -1063,7 +1063,7 @@ app.get('/particuliers/realisations', (c) => {
 app.get('/particuliers/entretien', (c) => {
   return c.render(
     <>
-      <div class="hero" style="min-height: 40vh;">
+      <div class="hero hero-small">
         <div class="hero-content">
           <h1>Entretien de vos sols en résine</h1>
           <p>Conseils pratiques pour préserver la beauté de vos revêtements</p>
@@ -1154,7 +1154,7 @@ app.get('/particuliers/entretien', (c) => {
 app.get('/particuliers/contact', (c) => {
   return c.render(
     <>
-      <div class="hero" style="min-height: 40vh;">
+      <div class="hero hero-small">
         <div class="hero-content">
           <h1>Contact Particuliers</h1>
           <p>Obtenez votre devis gratuit et personnalisé</p>
@@ -1245,7 +1245,7 @@ app.get('/particuliers/contact', (c) => {
 app.get('/mentions-legales', (c) => {
   return c.render(
     <>
-      <div class="hero" style="min-height: 40vh;">
+      <div class="hero hero-small">
         <div class="hero-content">
           <h1>Mentions Légales</h1>
         </div>
@@ -1283,7 +1283,7 @@ app.get('/mentions-legales', (c) => {
 app.get('/cgv', (c) => {
   return c.render(
     <>
-      <div class="hero" style="min-height: 40vh;">
+      <div class="hero hero-small">
         <div class="hero-content">
           <h1>Conditions Générales de Vente</h1>
         </div>
