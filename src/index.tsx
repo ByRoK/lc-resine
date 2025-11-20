@@ -12,6 +12,7 @@ app.get('/', (c) => {
   return c.render(
     <>
       <div class="split-container">
+        <img src="/static/images/realisations/sol-industriel-entrepot.jpg" alt="Sol résine professionnel" class="split-background" />
         <div class="split-header">
           <div class="container">
             <h1 class="animate-fade-in">L&C Résine</h1>
@@ -367,18 +368,18 @@ app.get('/professionnels/realisations', (c) => {
             </div>
             
             <div class="gallery-item">
-              <img src="/static/images/realisations/realisation-pro-02.jpg" alt="Grande surface industrielle" />
+              <img src="/static/images/realisations/sol-industriel-entrepot.jpg" alt="Entrepôt industriel" />
               <div class="gallery-overlay">
-                <h4>Entrepôt logistique</h4>
-                <p>Revêtement résine pour trafic intense et charges lourdes</p>
+                <h4>Entrepôt industriel</h4>
+                <p>Sol résine gris haute résistance avec marquage</p>
               </div>
             </div>
             
             <div class="gallery-item">
-              <img src="/static/images/realisations/realisation-pro-03.jpg" alt="Application résine en cours" />
+              <img src="/static/images/realisations/application-resine-gris.jpg" alt="Application résine en cours" />
               <div class="gallery-overlay">
                 <h4>Application résine époxy</h4>
-                <p>Travaux en cours - Technique professionnelle</p>
+                <p>Technique professionnelle d'application au sol</p>
               </div>
             </div>
             
@@ -399,26 +400,26 @@ app.get('/professionnels/realisations', (c) => {
             </div>
             
             <div class="gallery-item">
-              <img src="/static/images/realisations/realisation-pro-06.jpg" alt="Parking souterrain avec marquage" />
+              <img src="/static/images/realisations/sol-resine-granulat-garage.jpg" alt="Sol résine granulat" />
               <div class="gallery-overlay">
-                <h4>Parking souterrain</h4>
-                <p>Résine époxy avec marquage au sol sécuritaire</p>
+                <h4>Garage / Parking résidentiel</h4>
+                <p>Sol résine avec granulats effet terrazzo</p>
               </div>
             </div>
             
             <div class="gallery-item">
-              <img src="/static/images/realisations/realisation-pro-07.jpg" alt="Atelier industriel" />
+              <img src="/static/images/realisations/sol-resine-bleu-brillant.jpg" alt="Sol résine bleu brillant" />
               <div class="gallery-overlay">
-                <h4>Atelier industriel</h4>
-                <p>Sol résine résistant aux huiles et produits chimiques</p>
+                <h4>Salle sportive / Gymnase</h4>
+                <p>Sol résine bleu haute brillance antidérapant</p>
               </div>
             </div>
             
             <div class="gallery-item">
-              <img src="/static/images/realisations/realisation-pro-08.jpg" alt="Hangar aéronautique" />
+              <img src="/static/images/realisations/sol-industriel-hangar.jpg" alt="Hangar industriel" />
               <div class="gallery-overlay">
-                <h4>Hangar aéronautique</h4>
-                <p>Sol technique ultra-résistant pour environnement exigeant</p>
+                <h4>Hangar industriel</h4>
+                <p>Sol résine gris pour zone de stockage et production</p>
               </div>
             </div>
             
