@@ -497,7 +497,7 @@ app.get('/professionnels/process', (c) => {
             </div>
           </div>
           
-          <div class="card-grid mt-3">
+          <div class="card-grid-2col mt-3">
             <div class="card">
               <div class="card-icon">✅</div>
               <h3>Contrôle qualité</h3>
