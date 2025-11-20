@@ -584,7 +584,7 @@ app.get('/particuliers', (c) => {
     <>
       {/* Hero avec grande image immersive */}
       <div class="hero">
-        <img src="/static/images/realisations/realisation-pro-03.jpg" alt="Modern Home Flooring" class="hero-image" />
+        <img src="/static/images/generated/sol-resine-interieur-1.jpg" alt="Sol résine intérieur moderne" class="hero-image" />
         <div class="hero-content">
           <h1>Transformez votre maison avec des sols en résine élégants et durables</h1>
           <p>Intérieurs, terrasses, garages, escaliers... Découvrez des revêtements esthétiques et faciles d'entretien pour tous vos espaces de vie.</p>
@@ -644,7 +644,7 @@ app.get('/particuliers', (c) => {
         <div class="container">
           <div class="image-text-section reverse">
             <div class="image-text-image">
-              <img src="/static/images/realisations/realisation-pro-04.jpg" alt="Modern Interior" />
+              <img src="/static/images/generated/sol-resine-interieur-2.jpg" alt="Salon moderne avec sol résine" />
             </div>
             <div class="image-text-content">
               <h2>Des espaces sublimés par la résine</h2>
@@ -710,7 +710,7 @@ app.get('/particuliers', (c) => {
         <div class="container">
           <div class="image-text-section">
             <div class="image-text-image">
-              <img src="/static/images/realisations/realisation-pro-05.jpg" alt="Stone Carpet" />
+              <img src="/static/images/generated/moquette-pierre-piscine-1.jpg" alt="Moquette de pierre plage de piscine" />
             </div>
             <div class="image-text-content">
               <h2>La moquette de pierre : le must pour l'extérieur</h2>
@@ -879,6 +879,42 @@ app.get('/particuliers/moquette-pierre', (c) => {
             </div>
           </div>
           
+          <div class="section-title mt-4">
+            <div class="section-title-small">Nos Réalisations</div>
+            <h2>Moquette de pierre en action</h2>
+          </div>
+          
+          <div class="gallery-grid">
+            <div class="gallery-item">
+              <img src="/static/images/generated/moquette-pierre-piscine-1.jpg" alt="Moquette de pierre piscine 1" />
+              <div class="gallery-overlay">
+                <h4>Plage de piscine</h4>
+                <p>Moquette de pierre drainante et antidérapante</p>
+              </div>
+            </div>
+            <div class="gallery-item">
+              <img src="/static/images/generated/moquette-pierre-piscine-2.jpg" alt="Moquette de pierre piscine 2" />
+              <div class="gallery-overlay">
+                <h4>Contour de piscine</h4>
+                <p>Aspect naturel et confortable pieds nus</p>
+              </div>
+            </div>
+            <div class="gallery-item">
+              <img src="/static/images/generated/moquette-pierre-terrasse-1.jpg" alt="Moquette de pierre terrasse 1" />
+              <div class="gallery-overlay">
+                <h4>Terrasse extérieure</h4>
+                <p>Élégance et durabilité pour vos espaces outdoor</p>
+              </div>
+            </div>
+            <div class="gallery-item">
+              <img src="/static/images/generated/moquette-pierre-terrasse-2.jpg" alt="Moquette de pierre terrasse 2" />
+              <div class="gallery-overlay">
+                <h4>Terrasse moderne</h4>
+                <p>Design contemporain et résistance aux intempéries</p>
+              </div>
+            </div>
+          </div>
+          
           <div class="card mt-3">
             <h3>Utilisations</h3>
             <div style="display: grid; gap: 1rem; margin-top: 1rem;">
@@ -942,52 +978,95 @@ app.get('/particuliers/realisations', (c) => {
       
       <section class="section">
         <div class="container">
+          {/* Sol Résine - Intérieurs */}
+          <div class="section-title">
+            <div class="section-title-small">Intérieurs</div>
+            <h2><i class="fas fa-home"></i> Sol Résine - Espaces de vie</h2>
+          </div>
           <div class="gallery-grid">
             <div class="gallery-item">
-              <img src="/static/images/realisations/realisation-pro-03.jpg" alt="Garage résine grise" />
+              <img src="/static/images/generated/sol-resine-interieur-1.jpg" alt="Sol résine intérieur moderne" />
+              <div class="gallery-overlay">
+                <h4>Intérieur moderne</h4>
+                <p>Sol résine époxy élégant et lumineux</p>
+              </div>
+            </div>
+            
+            <div class="gallery-item">
+              <img src="/static/images/generated/sol-resine-interieur-2.jpg" alt="Salon avec sol résine" />
+              <div class="gallery-overlay">
+                <h4>Salon contemporain</h4>
+                <p>Finition lisse et brillante</p>
+              </div>
+            </div>
+            
+            <div class="gallery-item">
+              <img src="/static/images/generated/sol-resine-interieur-3.jpg" alt="Pièce à vivre sol résine" />
+              <div class="gallery-overlay">
+                <h4>Espace de vie</h4>
+                <p>Design épuré et facile d'entretien</p>
+              </div>
+            </div>
+          </div>
+
+          {/* Sol Résine - Garages */}
+          <div class="section-title mt-4">
+            <div class="section-title-small">Garages</div>
+            <h2><i class="fas fa-car"></i> Sol Résine - Ultra-résistant</h2>
+          </div>
+          <div class="gallery-grid">
+            <div class="gallery-item">
+              <img src="/static/images/generated/sol-resine-garage-1.jpg" alt="Sol résine garage professionnel" />
               <div class="gallery-overlay">
                 <h4>Garage résidentiel</h4>
-                <p>Résine époxy grise effet béton ciré</p>
+                <p>Résistance maximale aux hydrocarbures</p>
               </div>
             </div>
             
             <div class="gallery-item">
-              <img src="/static/images/realisations/realisation-pro-06.jpg" alt="Parking privé" />
+              <img src="/static/images/generated/sol-resine-garage-2.jpg" alt="Sol garage ultra-résistant" />
               <div class="gallery-overlay">
-                <h4>Parking privé avec marquage</h4>
-                <p>Sol résine avec délimitation personnalisée</p>
+                <h4>Revêtement garage</h4>
+                <p>Finition antidérapante et durable</p>
+              </div>
+            </div>
+          </div>
+
+          {/* Moquette de Pierre - Extérieurs */}
+          <div class="section-title mt-4">
+            <div class="section-title-small">Extérieurs</div>
+            <h2><i class="fas fa-water"></i> Moquette de Pierre - Piscines & Terrasses</h2>
+          </div>
+          <div class="gallery-grid">
+            <div class="gallery-item">
+              <img src="/static/images/generated/moquette-pierre-piscine-1.jpg" alt="Moquette de pierre piscine" />
+              <div class="gallery-overlay">
+                <h4>Plage de piscine</h4>
+                <p>Drainante et confortable pieds nus</p>
               </div>
             </div>
             
             <div class="gallery-item">
-              <img src="/static/images/realisations/realisation-pro-02.jpg" alt="Grande surface résine" />
+              <img src="/static/images/generated/moquette-pierre-piscine-2.jpg" alt="Contour piscine moquette pierre" />
               <div class="gallery-overlay">
-                <h4>Grand garage / Atelier</h4>
-                <p>Revêtement résine résistant et facile d'entretien</p>
+                <h4>Contour piscine</h4>
+                <p>Aspect naturel et antidérapant</p>
               </div>
             </div>
             
             <div class="gallery-item">
-              <img src="/static/images/realisations/realisation-pro-10.jpg" alt="Sol résine bleu" />
+              <img src="/static/images/generated/moquette-pierre-terrasse-1.jpg" alt="Terrasse moquette de pierre" />
               <div class="gallery-overlay">
-                <h4>Espace moderne</h4>
-                <p>Résine colorée pour un effet contemporain</p>
+                <h4>Terrasse extérieure</h4>
+                <p>Élégance et durabilité outdoor</p>
               </div>
             </div>
             
             <div class="gallery-item">
-              <img src="/static/images/realisations/realisation-pro-01.jpg" alt="Sol brillant" />
+              <img src="/static/images/generated/moquette-pierre-terrasse-2.jpg" alt="Terrasse moderne pierre" />
               <div class="gallery-overlay">
-                <h4>Sol haute brillance</h4>
-                <p>Finition miroir pour un effet luxueux</p>
-              </div>
-            </div>
-            
-            <div class="gallery-item">
-              <img src="/static/images/realisations/realisation-pro-08.jpg" alt="Hangar privé" />
-              <div class="gallery-overlay">
-                <h4>Hangar / Local technique</h4>
-                <p>Sol résine blanc ultra-résistant</p>
+                <h4>Terrasse contemporaine</h4>
+                <p>Résistance aux intempéries</p>
               </div>
             </div>
           </div>
