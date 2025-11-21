@@ -1,9 +1,160 @@
 import { Hono } from 'hono'
 import { renderer } from './renderer'
+import { Resend } from 'resend'
 
-const app = new Hono()
+type Bindings = {
+  RESEND_API_KEY: string;
+}
+
+const app = new Hono<{ Bindings: Bindings }>()
 
 app.use(renderer)
+
+// ==========================================
+// API ROUTES - CONTACT FORMS
+// ==========================================
+
+// Route API pour contact particuliers
+app.post('/api/contact/particuliers', async (c) => {
+  try {
+    const resend = new Resend(c.env.RESEND_API_KEY)
+    const formData = await c.req.formData()
+    
+    const nom = formData.get('nom')
+    const email = formData.get('email')
+    const telephone = formData.get('telephone')
+    const typeProjet = formData.get('type-projet')
+    const surface = formData.get('surface')
+    const message = formData.get('message')
+    
+    await resend.emails.send({
+      from: 'L&C Résine <noreply@lc-resine.fr>',
+      to: 'secretariat@lc-resine.fr',
+      subject: `[Particulier] Nouvelle demande de devis - ${typeProjet}`,
+      html: `
+        <h2>Nouvelle demande de devis - Particulier</h2>
+        <p><strong>Nom :</strong> ${nom}</p>
+        <p><strong>Email :</strong> ${email}</p>
+        <p><strong>Téléphone :</strong> ${telephone}</p>
+        <p><strong>Type de projet :</strong> ${typeProjet}</p>
+        <p><strong>Surface :</strong> ${surface} m²</p>
+        <p><strong>Message :</strong></p>
+        <p>${message || 'Aucun message'}</p>
+      `
+    })
+    
+    return c.html(`
+      <!DOCTYPE html>
+      <html>
+      <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="refresh" content="3;url=/particuliers/contact?success=true">
+        <style>
+          body { font-family: Arial, sans-serif; text-align: center; padding: 50px; }
+          .success { color: #10b981; font-size: 24px; margin-bottom: 20px; }
+        </style>
+      </head>
+      <body>
+        <div class="success">✅ Message envoyé avec succès !</div>
+        <p>Nous vous contacterons dans les plus brefs délais.</p>
+        <p>Redirection en cours...</p>
+      </body>
+      </html>
+    `)
+  } catch (error) {
+    console.error('Erreur envoi email:', error)
+    return c.html(`
+      <!DOCTYPE html>
+      <html>
+      <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="refresh" content="3;url=/particuliers/contact?error=true">
+        <style>
+          body { font-family: Arial, sans-serif; text-align: center; padding: 50px; }
+          .error { color: #ef4444; font-size: 24px; margin-bottom: 20px; }
+        </style>
+      </head>
+      <body>
+        <div class="error">❌ Erreur lors de l'envoi</div>
+        <p>Veuillez réessayer ou nous contacter directement.</p>
+        <p>Redirection en cours...</p>
+      </body>
+      </html>
+    `, 500)
+  }
+})
+
+// Route API pour contact professionnels
+app.post('/api/contact/professionnels', async (c) => {
+  try {
+    const resend = new Resend(c.env.RESEND_API_KEY)
+    const formData = await c.req.formData()
+    
+    const nom = formData.get('nom')
+    const secteur = formData.get('secteur')
+    const surface = formData.get('surface')
+    const solActuel = formData.get('sol-actuel')
+    const telephone = formData.get('telephone')
+    const email = formData.get('email')
+    const message = formData.get('message')
+    
+    await resend.emails.send({
+      from: 'L&C Résine <noreply@lc-resine.fr>',
+      to: 'secretariat@lc-resine.fr',
+      subject: `[Professionnel] Demande visite technique - ${secteur}`,
+      html: `
+        <h2>Nouvelle demande visite technique - Professionnel</h2>
+        <p><strong>Nom / Entreprise :</strong> ${nom}</p>
+        <p><strong>Secteur d'activité :</strong> ${secteur}</p>
+        <p><strong>Surface :</strong> ${surface} m²</p>
+        <p><strong>Sol actuel :</strong> ${solActuel}</p>
+        <p><strong>Téléphone :</strong> ${telephone}</p>
+        <p><strong>Email :</strong> ${email}</p>
+        <p><strong>Message :</strong></p>
+        <p>${message || 'Aucun message'}</p>
+      `
+    })
+    
+    return c.html(`
+      <!DOCTYPE html>
+      <html>
+      <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="refresh" content="3;url=/professionnels/contact?success=true">
+        <style>
+          body { font-family: Arial, sans-serif; text-align: center; padding: 50px; }
+          .success { color: #10b981; font-size: 24px; margin-bottom: 20px; }
+        </style>
+      </head>
+      <body>
+        <div class="success">✅ Message envoyé avec succès !</div>
+        <p>Nous vous contacterons rapidement pour planifier la visite technique.</p>
+        <p>Redirection en cours...</p>
+      </body>
+      </html>
+    `)
+  } catch (error) {
+    console.error('Erreur envoi email:', error)
+    return c.html(`
+      <!DOCTYPE html>
+      <html>
+      <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="refresh" content="3;url=/professionnels/contact?error=true">
+        <style>
+          body { font-family: Arial, sans-serif; text-align: center; padding: 50px; }
+          .error { color: #ef4444; font-size: 24px; margin-bottom: 20px; }
+        </style>
+      </head>
+      <body>
+        <div class="error">❌ Erreur lors de l'envoi</div>
+        <p>Veuillez réessayer ou nous contacter directement.</p>
+        <p>Redirection en cours...</p>
+      </body>
+      </html>
+    `, 500)
+  }
+})
 
 // ==========================================
 // PAGE D'ACCUEIL PRINCIPALE (SPLIT)
@@ -546,7 +697,7 @@ app.get('/professionnels/contact', (c) => {
       <section class="section">
         <div class="container">
           <div class="card" style="max-width: 700px; margin: 0 auto;">
-            <form>
+            <form method="POST" action="/api/contact/professionnels">
               <div class="form-group">
                 <label for="nom">Nom / Entreprise *</label>
                 <input type="text" id="nom" name="nom" required />
@@ -1294,7 +1445,7 @@ app.get('/particuliers/contact', (c) => {
       <section class="section">
         <div class="container">
           <div class="card" style="max-width: 700px; margin: 0 auto;">
-            <form>
+            <form method="POST" action="/api/contact/particuliers">
               <div class="form-group">
                 <label for="nom">Nom *</label>
                 <input type="text" id="nom" name="nom" required />
