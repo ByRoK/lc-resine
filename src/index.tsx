@@ -1613,4 +1613,54 @@ app.get('/cgv', (c) => {
   )
 })
 
+// ==========================================
+// SEO ROUTES - Sitemap & Robots
+// ==========================================
+
+// Route pour sitemap.xml
+app.get('/sitemap.xml', async (c) => {
+  const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://www.lc-resine.fr/</loc><lastmod>2025-11-21</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://www.lc-resine.fr/professionnels</loc><lastmod>2025-11-21</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://www.lc-resine.fr/professionnels/prestations</loc><lastmod>2025-11-21</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.lc-resine.fr/professionnels/realisations</loc><lastmod>2025-11-21</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.lc-resine.fr/professionnels/process</loc><lastmod>2025-11-21</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.lc-resine.fr/professionnels/contact</loc><lastmod>2025-11-21</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.lc-resine.fr/particuliers</loc><lastmod>2025-11-21</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://www.lc-resine.fr/particuliers/revetements</loc><lastmod>2025-11-21</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.lc-resine.fr/particuliers/moquette-pierre</loc><lastmod>2025-11-21</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.lc-resine.fr/particuliers/realisations</loc><lastmod>2025-11-21</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.lc-resine.fr/particuliers/entretien</loc><lastmod>2025-11-21</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.lc-resine.fr/particuliers/contact</loc><lastmod>2025-11-21</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.lc-resine.fr/mentions-legales</loc><lastmod>2025-11-21</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://www.lc-resine.fr/cgv</loc><lastmod>2025-11-21</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+</urlset>`;
+  
+  return c.text(sitemap, 200, {
+    'Content-Type': 'application/xml; charset=utf-8',
+  })
+})
+
+// Route pour robots.txt
+app.get('/robots.txt', (c) => {
+  const robots = `# robots.txt pour L&C Résine
+User-agent: *
+Allow: /
+
+Sitemap: https://www.lc-resine.fr/sitemap.xml
+
+Disallow: /static/app.js
+Disallow: /static/style.css
+
+User-agent: Googlebot-Image
+Allow: /static/images/
+
+Crawl-delay: 1`;
+  
+  return c.text(robots, 200, {
+    'Content-Type': 'text/plain; charset=utf-8',
+  })
+})
+
 export default app
