@@ -1,0 +1,19 @@
+# robots.txt pour L&C Résine
+# Permet à tous les moteurs de recherche d'indexer le site
+
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://www.lc-resine.fr/sitemap.xml
+
+# Empêcher l'indexation des assets non pertinents
+Disallow: /static/app.js
+Disallow: /static/style.css
+
+# Crawler des images autorisé
+User-agent: Googlebot-Image
+Allow: /static/images/
+
+# Délai entre les requêtes (en secondes)
+Crawl-delay: 1

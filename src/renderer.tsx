@@ -9,8 +9,37 @@ export const renderer = jsxRenderer(({ children, title, showHeader = true, showF
         <meta name="apple-mobile-web-app-capable" content="yes" />
         <meta name="apple-mobile-web-app-status-bar-style" content="default" />
         <meta name="format-detection" content="telephone=yes" />
-        <title>{title || 'L&C Résine - Revêtements de sols professionnels'}</title>
-        <meta name="description" content="L&C Résine - Experts en revêtements de sols en résine pour professionnels et particuliers" />
+        
+        {/* SEO Meta Tags */}
+        <title>{title || 'L&C Résine - Revêtements de sols en résine pour professionnels et particuliers'}</title>
+        <meta name="description" content="L&C Résine, expert en revêtements de sols en résine époxy, moquette de pierre pour professionnels et particuliers. Intervention dans toute la France. Devis gratuit." />
+        <meta name="keywords" content="L&C Résine, LC Résine, lc resine, résine époxy, sol résine, moquette de pierre, revêtement sol, sol industriel, sol garage, terrasse résine, Finhan, Tarn-et-Garonne, France" />
+        <meta name="author" content="L&C Résine" />
+        <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+        
+        {/* Open Graph / Facebook */}
+        <meta property="og:type" content="website" />
+        <meta property="og:url" content="https://www.lc-resine.fr/" />
+        <meta property="og:title" content={title || 'L&C Résine - Revêtements de sols en résine'} />
+        <meta property="og:description" content="Expert en revêtements de sols en résine époxy et moquette de pierre. Intervention dans toute la France." />
+        <meta property="og:image" content="https://www.lc-resine.fr/static/images/logo-lc-resine.png" />
+        <meta property="og:locale" content="fr_FR" />
+        <meta property="og:site_name" content="L&C Résine" />
+        
+        {/* Twitter */}
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:url" content="https://www.lc-resine.fr/" />
+        <meta name="twitter:title" content={title || 'L&C Résine - Revêtements de sols en résine'} />
+        <meta name="twitter:description" content="Expert en revêtements de sols en résine époxy et moquette de pierre. Intervention dans toute la France." />
+        <meta name="twitter:image" content="https://www.lc-resine.fr/static/images/logo-lc-resine.png" />
+        
+        {/* Informations de contact structurées */}
+        <meta name="geo.region" content="FR-82" />
+        <meta name="geo.placename" content="Finhan" />
+        <meta name="geo.position" content="43.9589;1.2219" />
+        
+        {/* Canonical URL */}
+        <link rel="canonical" href="https://www.lc-resine.fr/" />
         
         {/* Favicon */}
         <link rel="icon" type="image/png" href="/static/images/logo-lc-resine.png" />
