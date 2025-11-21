@@ -74,6 +74,9 @@
 
 html {
   scroll-behavior: smooth;
+  /* Fix pour iOS WebView */
+  -webkit-text-size-adjust: 100%;
+  height: 100%;
 }
 
 body {
@@ -84,6 +87,10 @@ body {
   overflow-x: hidden;
   font-size: 16px;
   font-weight: var(--font-weight-normal);
+  /* Fix pour iOS WebView scroll */
+  -webkit-overflow-scrolling: touch;
+  min-height: 100%;
+  position: relative;
 }
 
 /* Typographie - Style professionnel Sika/Conica */
@@ -499,10 +506,14 @@ header.scrolled {
 /* Split page (page d'accueil) */
 .split-container {
   height: 100vh;
+  /* Fix pour iOS WebView - utiliser height au lieu de vh */
+  min-height: 100vh;
   display: flex;
   flex-direction: column;
   overflow: hidden;
   position: relative;
+  /* Fix pour scroll iOS */
+  -webkit-overflow-scrolling: touch;
 }
 
 .split-background {
@@ -2195,4 +2206,66 @@ footer {
 .testimonial-location {
   font-size: 0.9375rem;
   color: var(--color-gray-600);
+}
+
+/* ==========================================
+   FIX POUR iOS WEBVIEW (App Google, Facebook, etc.)
+   ========================================== */
+
+/* Support iOS WebView - Notamment app Google */
+@supports (-webkit-touch-callout: none) {
+  /* Fix pour iOS spécifiquement */
+  html {
+    height: -webkit-fill-available;
+  }
+  
+  body {
+    min-height: -webkit-fill-available;
+  }
+  
+  .split-container {
+    min-height: -webkit-fill-available;
+  }
+  
+  /* Fix pour les inputs sur iOS - évite le zoom */
+  input[type="text"],
+  input[type="email"],
+  input[type="tel"],
+  input[type="number"],
+  select,
+  textarea {
+    font-size: 16px !important;
+  }
+  
+  /* Améliore le scroll sur iOS */
+  * {
+    -webkit-overflow-scrolling: touch;
+  }
+}
+
+/* Fix spécifique pour très petits écrans iOS */
+@media only screen and (max-width: 767px) and (-webkit-min-device-pixel-ratio: 2) {
+  /* iPhone et iPad */
+  .split-container {
+    height: auto;
+    min-height: 100vh;
+  }
+  
+  .hero {
+    min-height: 70vh;
+  }
+  
+  /* Fix boutons tactiles iOS */
+  button,
+  .btn,
+  a {
+    -webkit-tap-highlight-color: rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+  }
+  
+  /* Évite les problèmes de position fixed sur iOS */
+  header {
+    position: -webkit-sticky;
+    position: sticky;
+  }
 }

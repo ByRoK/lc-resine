@@ -329,11 +329,42 @@ document.addEventListener('DOMContentLoaded', function() {
   }
   
   // =====================================
+  // Fix pour iOS WebView (App Google, Facebook, etc.)
+  // =====================================
+  
+  // Détecter si on est dans un WebView
+  const isWebView = (function() {
+    const ua = navigator.userAgent || navigator.vendor || window.opera;
+    // Détecter iOS WebView
+    return (/(iPhone|iPod|iPad).*AppleWebKit(?!.*Safari)/i.test(ua)) || 
+           // Détecter App Google
+           (/GSA/.test(ua));
+  })();
+  
+  if (isWebView) {
+    console.log('⚠️ WebView détecté - Application des corrections');
+    
+    // Fix pour le scroll sur iOS WebView
+    document.body.style.webkitOverflowScrolling = 'touch';
+    
+    // Fix pour la hauteur viewport sur iOS
+    const setVh = () => {
+      const vh = window.innerHeight * 0.01;
+      document.documentElement.style.setProperty('--vh', `${vh}px`);
+    };
+    
+    setVh();
+    window.addEventListener('resize', setVh);
+    window.addEventListener('orientationchange', setVh);
+  }
+  
+  // =====================================
   // Console log pour debug
   // =====================================
   console.log('🎨 L&C RÉSINE - Site web chargé avec succès');
   console.log('📱 Largeur écran:', window.innerWidth + 'px');
   console.log('💻 Mode:', window.innerWidth >= 1024 ? 'Desktop' : window.innerWidth >= 768 ? 'Tablet' : 'Mobile');
+  console.log('🌐 WebView:', isWebView ? 'OUI (App Google, Facebook, etc.)' : 'NON (Navigateur standard)');
   
 });
 
