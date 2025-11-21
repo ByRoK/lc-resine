@@ -8,6 +8,21 @@ type Bindings = {
 
 const app = new Hono<{ Bindings: Bindings }>()
 
+// ==========================================
+// MIDDLEWARE - Redirection www
+// ==========================================
+app.use('*', async (c, next) => {
+  const url = new URL(c.req.url)
+  
+  // Si le domaine est lc-resine.fr (sans www), rediriger vers www.lc-resine.fr
+  if (url.hostname === 'lc-resine.fr') {
+    url.hostname = 'www.lc-resine.fr'
+    return c.redirect(url.toString(), 301)
+  }
+  
+  await next()
+})
+
 app.use(renderer)
 
 // ==========================================
